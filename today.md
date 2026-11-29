@@ -1,22 +1,33 @@
 # 每日归档 2026-11-29
 
-## ClaudeCode_自动加入_每日推荐 — 7 首
+## ClaudeCode_自动加入_每日推荐 — 17 首
 
 | # | 歌名 | 歌手 | 时长 |
 |---|------|------|------|
-| 1 | [Chasing You](https://music.163.com/song?id=3413460510) | Paperman / TIC | 1:49 |
-| 2 | [我的生命是一万次的春和景明](https://music.163.com/song?id=2143288478) | Hea2t | 2:52 |
-| 3 | [Pale Moonlight](https://music.163.com/song?id=3463691189) | 宋骏宇 / S1ent | 2:16 |
-| 4 | [藥](https://music.163.com/song?id=1804847470) | 榭季生 | 2:33 |
-| 5 | [keshi x Chill R&B Guitar Type Beat "Ripple"](https://music.163.com/song?id=2610321486) | 4Hunnid | 3:50 |
-| 6 | [水体失声](https://music.163.com/song?id=3456817571) | CigarHan | 3:08 |
-| 7 | [看完花火再回](https://music.163.com/song?id=3446955182) | rubenmccarter | 4:02 |
+| 1 | [From the Subway Train (Extended Version)](https://music.163.com/song?id=2023080352) | Vansire | 2:21 |
+| 2 | [have a good dream](https://music.163.com/song?id=3459689820) | 王OK | 3:24 |
+| 3 | [Out of Nowhere](https://music.163.com/song?id=3463569458) | Gracie Abrams | 2:52 |
+| 4 | [Matter of Time](https://music.163.com/song?id=3418475) | Shannon Hurley | 4:33 |
+| 5 | [银莲花](https://music.163.com/song?id=3459894280) | Youzee Music | 2:07 |
+| 6 | [Looking Back](https://music.163.com/song?id=1329010612) | Gloria Tells | 2:56 |
+| 7 | [Áfrika](https://music.163.com/song?id=1296278157) | CLUBZ | 3:43 |
+| 8 | [风铃](https://music.163.com/song?id=3403276420) | 反返 | 4:10 |
+| 9 | [Осколки](https://music.163.com/song?id=2037072752) | Перемотка / внимание брусника! | 3:50 |
+| 10 | [想和你迎着台风去看海](https://music.163.com/song?id=1979042819) | 桑拿猫黑糖 / 洛天依 | 1:41 |
+| 11 | [Chasing You](https://music.163.com/song?id=3413460510) | Paperman / TIC | 1:49 |
+| 12 | [我的生命是一万次的春和景明](https://music.163.com/song?id=2143288478) | Hea2t | 2:52 |
+| 13 | [Pale Moonlight](https://music.163.com/song?id=3463691189) | 宋骏宇 / S1ent | 2:16 |
+| 14 | [藥](https://music.163.com/song?id=1804847470) | 榭季生 | 2:33 |
+| 15 | [keshi x Chill R&B Guitar Type Beat "Ripple"](https://music.163.com/song?id=2610321486) | 4Hunnid | 3:50 |
+| 16 | [水体失声](https://music.163.com/song?id=3456817571) | CigarHan | 3:08 |
+| 17 | [看完花火再回](https://music.163.com/song?id=3446955182) | rubenmccarter | 4:02 |
 
-## ClaudeCode_自动加入_私人雷达 — 1 首
+## ClaudeCode_自动加入_私人雷达 — 2 首
 
 | # | 歌名 | 歌手 | 时长 |
 |---|------|------|------|
-| 1 | [Come Around Me](https://music.163.com/song?id=1853811277) | Justin Bieber | 3:20 |
+| 1 | [Fearless](https://music.163.com/song?id=514774639) | Lost Sky | 3:14 |
+| 2 | [Come Around Me](https://music.163.com/song?id=1853811277) | Justin Bieber | 3:20 |
 
 ## ClaudeCode_自动加入_时光雷达 — 11 首
 
@@ -48,7 +59,7 @@
 | 8 | [Enter Darkness](https://music.163.com/song?id=1464318716) | Re-Logic / Jonathan Van Den Wijngaarden / Frank Klepacki | 2:36 |
 | 9 | [Superhuman (Kosling Edit)](https://music.163.com/song?id=1453259059) | Thomas Gold / David Shane / Kosling | 3:37 |
 
-> 今日共新增 28 首
+> 今日共新增 39 首
 
 ---
-自动生成于 2026-11-29 05:45 · netease-daily-sync
+自动生成于 2026-11-29 15:49 · netease-daily-sync
