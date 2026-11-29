@@ -3,6 +3,7 @@ name: Daily Sync
 on:
   schedule:
     - cron: '30 22 * * *'   # 每天 06:30 北京时间
+    - cron: '30 6 * * *'    # 每天 14:30 北京时间再次运行，补救早上的启动失败或延迟
   workflow_dispatch:          # 手动触发
 
 permissions:

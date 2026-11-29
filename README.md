@@ -5,7 +5,7 @@
 ## 工作原理
 
 ```
-GitHub Actions (每天 06:30 云端运行)
+GitHub Actions (每天 06:30 和 14:30 北京时间云端运行；第二次作为补跑)
   ├─ 每日推荐 → ClaudeCode_自动加入_每日推荐
   ├─ 欧美私人订制 → ClaudeCode_自动加入_欧美私人订制
   ├─ 私人雷达 → ClaudeCode_自动加入_私人雷达
