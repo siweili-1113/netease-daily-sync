@@ -1,69 +1,75 @@
-# 每日归档 2026-12-03
+# 每日归档 2026-12-04
 
-## ClaudeCode_自动加入_每日推荐 — 3 首
-
-| # | 歌名 | 歌手 | 时长 |
-|---|------|------|------|
-| 1 | [mp3](https://music.163.com/song?id=3463176401) | ariiol | 2:31 |
-| 2 | [Tucker Mckee - Jazz Type Beat](https://music.163.com/song?id=2000667578) | DJ-SoFun | 2:39 |
-| 3 | [MCOM](https://music.163.com/song?id=3332142775) | Uncle Jus | 3:20 |
-
-## ClaudeCode_自动加入_欧美私人订制 — 2 首
+## ClaudeCode_自动加入_每日推荐 — 8 首
 
 | # | 歌名 | 歌手 | 时长 |
 |---|------|------|------|
-| 1 | [Fly Away feat. Melvin & Alastor Uchiha (Radio Edit)](https://music.163.com/song?id=548617595) | Freaky DJs | 3:47 |
-| 2 | [High Speed](https://music.163.com/song?id=1855302032) | Emre Kabak | 2:53 |
+| 1 | [No stay](https://music.163.com/song?id=3464991452) | T-Chenxi / Puer | 3:09 |
+| 2 | [airplane mode](https://music.163.com/song?id=1322132356) | limbo | 2:44 |
+| 3 | [inshallah](https://music.163.com/song?id=3455587325) | bbno$ | 2:29 |
+| 4 | [Crystal Tree](https://music.163.com/song?id=3465598837) | 梦游动物园 | 3:54 |
+| 5 | [Starting From Zero (feat. Michael McDonald)](https://music.163.com/song?id=3463218067) | Justice / Michael McDonald | 3:10 |
+| 6 | [Far Away From Home](https://music.163.com/song?id=18098479) | Groove Coverage | 4:21 |
+| 7 | [刺客](https://music.163.com/song?id=3427623874) | 反返 | 3:53 |
+| 8 | [悋気 / Rinki](https://music.163.com/song?id=504264248) | Iwamizu | 3:05 |
 
-## ClaudeCode_自动加入_私人雷达 — 5 首
-
-| # | 歌名 | 歌手 | 时长 |
-|---|------|------|------|
-| 1 | [微醺](https://music.163.com/song?id=3459776090) | 阿怪 | 2:42 |
-| 2 | [日落归山海](https://music.163.com/song?id=3451102815) | 诅咒之翼·Cursewing | 2:07 |
-| 3 | [May I see U again-I love you 3000 times（翻自 MT1990）](https://music.163.com/song?id=1386495856) | MappleZS | 4:30 |
-| 4 | [争流口岸](https://music.163.com/song?id=2657833361) | 三Z-STUDIO / HOYO-MiX | 2:13 |
-| 5 | [Eternal Longing](https://music.163.com/song?id=3447201678) | ntil | 1:40 |
-
-## ClaudeCode_自动加入_时光雷达 — 8 首
+## ClaudeCode_自动加入_欧美私人订制 — 5 首
 
 | # | 歌名 | 歌手 | 时长 |
 |---|------|------|------|
-| 1 | [Alrighty Aphrodite](https://music.163.com/song?id=528478642) | Peach Pit | 3:27 |
-| 2 | [Holy moments](https://music.163.com/song?id=762501) | knotlamp | 3:56 |
-| 3 | [Nobody](https://music.163.com/song?id=33638366) | Another Story | 4:06 |
-| 4 | [MONTAGEM ECLIPSE](https://music.163.com/song?id=3318301554) | DJ FKU | 2:09 |
-| 5 | [Eden](https://music.163.com/song?id=1347855187) | Au5 / Danyka Nadeau | 5:12 |
-| 6 | [Buddy](https://music.163.com/song?id=413812997) | Various Artists | 2:02 |
-| 7 | [We Were In Love](https://music.163.com/song?id=27827996) | Ta-Ku | 3:49 |
-| 8 | [I Am You](https://music.163.com/song?id=2919622) | Kim Taylor | 4:34 |
+| 1 | [Gasolina Slow](https://music.163.com/song?id=3450978474) | RANGE / NENX | 3:00 |
+| 2 | [Lasso The Moon](https://music.163.com/song?id=3447355117) | Ashe | 3:42 |
+| 3 | [Beneath the Black Flag](https://music.163.com/song?id=28073560) | Miracle Of Sound | 2:40 |
+| 4 | [The Tide Is High (Get The Feeling)](https://music.163.com/song?id=5051754) | Atomic Kitten | 3:25 |
+| 5 | [Queen Vibes](https://music.163.com/song?id=1427879695) | Vedo | 2:52 |
 
-## ClaudeCode_自动加入_宝藏雷达 — 20 首
+## ClaudeCode_自动加入_私人雷达 — 4 首
 
 | # | 歌名 | 歌手 | 时长 |
 |---|------|------|------|
-| 1 | [Cuban Heel](https://music.163.com/song?id=3457782115) | Ecco2k | 2:49 |
-| 2 | [MANDALA (Slap House)](https://music.163.com/song?id=3459371077) | XiRXG | 2:02 |
-| 3 | [走你](https://music.163.com/song?id=3463698206) | 肖白_ | 3:24 |
-| 4 | [SWAG DAT](https://music.163.com/song?id=3460607780) | Jackies | 1:41 |
-| 5 | [春泥（迷雾散尽 一切终于变清晰）](https://music.163.com/song?id=3461001549) | 茉莉 / 雷米克斯 | 2:05 |
-| 6 | [I'm So Geeked](https://music.163.com/song?id=3466213827) | Che | 2:33 |
-| 7 | [花城](https://music.163.com/song?id=3456816317) | CigarHan | 2:19 |
-| 8 | [她堅强又不服輸](https://music.163.com/song?id=3464078741) | YuKIluv7 | 3:15 |
-| 9 | [栖息地](https://music.163.com/song?id=3462171336) | Fozik佛子克 | 4:09 |
-| 10 | [Sheep (Original Radio Edit)](https://music.163.com/song?id=3453659543) | Pink Floyd | 4:23 |
-| 11 | [过敏](https://music.163.com/song?id=3462868908) | Aioz | 4:08 |
-| 12 | [GMM](https://music.163.com/song?id=3457511580) | CHILLSENONE | 2:21 |
-| 13 | [Sky Burial](https://music.163.com/song?id=3457780445) | Ecco2k | 3:28 |
-| 14 | [我不是不想爱](https://music.163.com/song?id=27538085) | 张少谱 / 沫沫 | 3:41 |
-| 15 | [最可爱的人](https://music.163.com/song?id=1817725312) | 刘颖 | 4:05 |
-| 16 | [Please](https://music.163.com/song?id=28850312) | Robert J. P. Oberg | 3:06 |
-| 17 | [陌路离人](https://music.163.com/song?id=33872966) | 刘诺婕 | 4:10 |
-| 18 | [Runaway (Extended Mix)](https://music.163.com/song?id=1313897566) | AYOR | 3:11 |
-| 19 | [把你忘了](https://music.163.com/song?id=27562144) | Mc光光 | 4:32 |
-| 20 | [Are You with Me](https://music.163.com/song?id=571059960) | Lost Frequencies | 2:18 |
+| 1 | [Пятница](https://music.163.com/song?id=1487423651) | Дела Поважнее | 3:41 |
+| 2 | [Reaching Light](https://music.163.com/song?id=2710005996) | HOPERUI / Greyscale | 2:08 |
+| 3 | [Elements](https://music.163.com/song?id=3437428784) | John Michael Howell / ZVC | 2:40 |
+| 4 | [42](https://music.163.com/song?id=3468742458) | 莫文蔚 / Karen Mok & The Masters | 3:28 |
 
-> 今日共新增 38 首
+## ClaudeCode_自动加入_时光雷达 — 12 首
+
+| # | 歌名 | 歌手 | 时长 |
+|---|------|------|------|
+| 1 | [Stranded](https://music.163.com/song?id=1348713159) | Sistek / Alexanderson | 2:41 |
+| 2 | [Keep it safe](https://music.163.com/song?id=21932052) | Turn off your television | 3:30 |
+| 3 | [Waiting For You (DLDK Amsterdam 2017 Anthem)](https://music.163.com/song?id=535674750) | Sem Vox | 2:33 |
+| 4 | [Girl Like You [The Eh-oh Song]](https://music.163.com/song?id=3927550) | All Night Dynamite | 2:51 |
+| 5 | [Old Camera](https://music.163.com/song?id=2659750351) | Sugarcoat糖衣 | 3:28 |
+| 6 | [Don't Leave Without Me (Club Edit)](https://music.163.com/song?id=413740953) | The Him / Gia Koka | 4:28 |
+| 7 | [From Now On](https://music.163.com/song?id=1939028) | The Features | 3:21 |
+| 8 | [平生词（instrumental）](https://music.163.com/song?id=1302947761) | DoubleNIne | 2:53 |
+| 9 | [On Top Of The World](https://music.163.com/song?id=427542102) | Yves V / Sem Thomasson / Ruby Prophet | 3:09 |
+| 10 | [For What It's Worth](https://music.163.com/song?id=419594454) | L3V3LS | 4:37 |
+| 11 | [SkyCity(天空之城)](https://music.163.com/song?id=456658875) | Forwe兰斯 | 3:00 |
+| 12 | [Go Time](https://music.163.com/song?id=29717271) | Mark Petrie | 2:16 |
+
+## ClaudeCode_自动加入_宝藏雷达 — 15 首
+
+| # | 歌名 | 歌手 | 时长 |
+|---|------|------|------|
+| 1 | [Take What You Need](https://music.163.com/song?id=3459759306) | The Chainsmokers | 2:44 |
+| 2 | [七罪同临](https://music.163.com/song?id=3455662281) | 所长sama | 1:31 |
+| 3 | [入画](https://music.163.com/song?id=3448729942) | 礼越 | 3:39 |
+| 4 | [Way of Life](https://music.163.com/song?id=1435794914) | FEWZ | 3:20 |
+| 5 | [Whole Life](https://music.163.com/song?id=1810223258) | Kaivon / Nevve | 4:00 |
+| 6 | [One More Time](https://music.163.com/song?id=3421253491) | OAO | 2:30 |
+| 7 | [Oriental Blue](https://music.163.com/song?id=2529475) | Diana Boncheva | 5:03 |
+| 8 | [Voices of Spring](https://music.163.com/song?id=5034000) | Mantovani | 2:44 |
+| 9 | [Toccata](https://music.163.com/song?id=1606119) | Josh Vietti | 5:09 |
+| 10 | [Crystal Memories](https://music.163.com/song?id=1868201458) | Awakend / Heather Sommer | 3:08 |
+| 11 | [Burn It](https://music.163.com/song?id=523249117) | Axollo | 3:14 |
+| 12 | [The City](https://music.163.com/song?id=1823239854) | Clark Aboud | 3:46 |
+| 13 | [Dark Crystal](https://music.163.com/song?id=523251429) | Minnesota | 3:58 |
+| 14 | [Another Way to Die](https://music.163.com/song?id=2117338) | Jack White / Alicia Keys | 4:23 |
+| 15 | [Sagittarius](https://music.163.com/song?id=533291610) | 3mon / Shut Eye | 2:48 |
+
+> 今日共新增 44 首
 
 ---
-自动生成于 2026-12-03 16:08 · netease-daily-sync
+自动生成于 2026-12-04 05:40 · netease-daily-sync
