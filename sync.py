@@ -214,6 +214,7 @@ class NeteaseClient:
 # ═══════════════════════════════════════════════════════
 
 ROOT = Path(__file__).parent
+CHINA_TZ = timezone(timedelta(hours=8))
 
 
 def parse_song(song):
@@ -327,8 +328,7 @@ def get_today_added(client, state, date_str):
     基于 trackIds 的 at 时间戳，而非"本次运行新增量"——
     避免同一天多次运行 sync 时，后一次用 0 覆盖掉当天的记录。
     """
-    tz = timezone(timedelta(hours=8))
-    today_midnight = datetime.now(tz).replace(hour=0, minute=0, second=0, microsecond=0)
+    today_midnight = datetime.now(CHINA_TZ).replace(hour=0, minute=0, second=0, microsecond=0)
     ts = int(today_midnight.timestamp() * 1000)
 
     results = []
@@ -385,7 +385,7 @@ def generate_today_md(results, date_str):
 
     lines.append('')
     lines.append(f'---')
-    lines.append(f'自动生成于 {datetime.now().strftime("%Y-%m-%d %H:%M")} · netease-daily-sync')
+    lines.append(f'自动生成于 {datetime.now(CHINA_TZ).strftime("%Y-%m-%d %H:%M")} · netease-daily-sync')
     return '\n'.join(lines)
 
 
@@ -445,10 +445,10 @@ def parse_liked_from_md(md_path):
 # ═══════════════════════════════════════════════════════
 
 def cmd_sync(client, dry_run=False):
-    print(f'[sync] {datetime.now().strftime("%Y-%m-%d %H:%M")} 开始同步')
+    print(f'[sync] {datetime.now(CHINA_TZ).strftime("%Y-%m-%d %H:%M")} 开始同步')
     print()
 
-    date_str = datetime.now().strftime('%Y-%m-%d')
+    date_str = datetime.now(CHINA_TZ).strftime('%Y-%m-%d')
     state = load_state()
     results = []
     all_new_songs = []
