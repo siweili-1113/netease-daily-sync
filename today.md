@@ -1,17 +1,35 @@
 # 每日归档 2026-12-04
 
-## ClaudeCode_自动加入_每日推荐 — 8 首
+## ClaudeCode_自动加入_每日推荐 — 26 首
 
 | # | 歌名 | 歌手 | 时长 |
 |---|------|------|------|
-| 1 | [No stay](https://music.163.com/song?id=3464991452) | T-Chenxi / Puer | 3:09 |
-| 2 | [airplane mode](https://music.163.com/song?id=1322132356) | limbo | 2:44 |
-| 3 | [inshallah](https://music.163.com/song?id=3455587325) | bbno$ | 2:29 |
-| 4 | [Crystal Tree](https://music.163.com/song?id=3465598837) | 梦游动物园 | 3:54 |
-| 5 | [Starting From Zero (feat. Michael McDonald)](https://music.163.com/song?id=3463218067) | Justice / Michael McDonald | 3:10 |
-| 6 | [Far Away From Home](https://music.163.com/song?id=18098479) | Groove Coverage | 4:21 |
-| 7 | [刺客](https://music.163.com/song?id=3427623874) | 反返 | 3:53 |
-| 8 | [悋気 / Rinki](https://music.163.com/song?id=504264248) | Iwamizu | 3:05 |
+| 1 | [Techno Show](https://music.163.com/song?id=528478641) | Peach Pit | 3:46 |
+| 2 | [Hero Pt. II](https://music.163.com/song?id=2635099841) | Grabbitz | 3:35 |
+| 3 | [K21 Cypher: 饶舌歌](https://music.163.com/song?id=3464739759) | 蛋堡 / 国蛋 / 葛仲珊 | 6:12 |
+| 4 | [Fruit Salad](https://music.163.com/song?id=3462299286) | Superdou | 4:02 |
+| 5 | [Space Boogie](https://music.163.com/song?id=2890038) | Kurupt / Nate Dogg | 4:11 |
+| 6 | [Upside Down](https://music.163.com/song?id=1471916073) | JVKE | 1:54 |
+| 7 | [i was only temporary 2 u](https://music.163.com/song?id=2107662886) | my head is empty | 1:36 |
+| 8 | [1% Battery Girl 低电量女孩](https://music.163.com/song?id=3451609995) | ChiliChill乐团 / 三Z-STUDIO / HOYO-MiX | 3:28 |
+| 9 | [echo](https://music.163.com/song?id=3441631245) | FREEMAN | 3:34 |
+| 10 | [Chaikovsky(胜负已分)](https://music.163.com/song?id=3449928290) | ntil | 1:35 |
+| 11 | [Just The Two of Us](https://music.163.com/song?id=1496064572) | Kauai45 / Sweet Cocoa | 1:57 |
+| 12 | [Fairy](https://music.163.com/song?id=3457110451) | John Michael Howell | 3:03 |
+| 13 | [Homage](https://music.163.com/song?id=1427111021) | Mild High Club | 2:57 |
+| 14 | [Go Easy](https://music.163.com/song?id=3463218072) | Dua Lipa | 3:11 |
+| 15 | [MONTAGEM PARA SLAP](https://music.163.com/song?id=3443036500) | 花柚Flower / 棍圣 / Paperman | 2:05 |
+| 16 | [到此一游](https://music.163.com/song?id=3463696889) | 游客j6jsy | 2:08 |
+| 17 | [Straight A's](https://music.163.com/song?id=1979382551) | Connor Price | 2:11 |
+| 18 | [Calling My Phone](https://music.163.com/song?id=1819036135) | Lil Tjay / 6LACK | 3:25 |
+| 19 | [No stay](https://music.163.com/song?id=3464991452) | T-Chenxi / Puer | 3:09 |
+| 20 | [airplane mode](https://music.163.com/song?id=1322132356) | limbo | 2:44 |
+| 21 | [inshallah](https://music.163.com/song?id=3455587325) | bbno$ | 2:29 |
+| 22 | [Crystal Tree](https://music.163.com/song?id=3465598837) | 梦游动物园 | 3:54 |
+| 23 | [Starting From Zero (feat. Michael McDonald)](https://music.163.com/song?id=3463218067) | Justice / Michael McDonald | 3:10 |
+| 24 | [Far Away From Home](https://music.163.com/song?id=18098479) | Groove Coverage | 4:21 |
+| 25 | [刺客](https://music.163.com/song?id=3427623874) | 反返 | 3:53 |
+| 26 | [悋気 / Rinki](https://music.163.com/song?id=504264248) | Iwamizu | 3:05 |
 
 ## ClaudeCode_自动加入_欧美私人订制 — 5 首
 
@@ -69,7 +87,7 @@
 | 14 | [Another Way to Die](https://music.163.com/song?id=2117338) | Jack White / Alicia Keys | 4:23 |
 | 15 | [Sagittarius](https://music.163.com/song?id=533291610) | 3mon / Shut Eye | 2:48 |
 
-> 今日共新增 44 首
+> 今日共新增 62 首
 
 ---
-自动生成于 2026-12-04 05:40 · netease-daily-sync
+自动生成于 2026-12-04 19:09 · netease-daily-sync
