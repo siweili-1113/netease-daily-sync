@@ -1,5 +1,15 @@
 # 每日归档 2026-12-08
 
+## ClaudeCode_自动加入_每日推荐 — 5 首
+
+| # | 歌名 | 歌手 | 时长 |
+|---|------|------|------|
+| 1 | [坏天气](https://music.163.com/song?id=3463698091) | 游客j6jsy | 3:11 |
+| 2 | [LLLOVE YOU](https://music.163.com/song?id=3467872282) | 所长sama | 1:49 |
+| 3 | [⁢](https://music.163.com/song?id=3448289638) | ⁢ | 3:09 |
+| 4 | [Time is Broken](https://music.163.com/song?id=3343576085) | 氟西汀海 | 3:03 |
+| 5 | [小猫坏事做尽！](https://music.163.com/song?id=2645306904) | 小鷹 | 1:42 |
+
 ## ClaudeCode_自动加入_欧美私人订制 — 1 首
 
 | # | 歌名 | 歌手 | 时长 |
@@ -53,7 +63,7 @@
 | 17 | [Mammas Don't Let Your Babies Grow up to Be Cowboys](https://music.163.com/song?id=5049635) | Ed Bruce | 3:20 |
 | 18 | [The Invisible Girl](https://music.163.com/song?id=26071310) | Parov Stelar Trio | 5:49 |
 
-> 今日共新增 33 首
+> 今日共新增 38 首
 
 ---
-自动生成于 2026-12-08 04:06 · netease-daily-sync
+自动生成于 2026-12-08 15:48 · netease-daily-sync
