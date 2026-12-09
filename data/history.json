@@ -2,7 +2,7 @@
   "2026-07-06": {
     "total_new": 163
   },
-  "total_archived": 9210,
+  "total_archived": 9235,
   "last_sync": "2026-12-09",
   "2026-07-07": {
     "total_new": 163
@@ -449,6 +449,6 @@
     "total_new": 38
   },
   "2026-12-09": {
-    "total_new": 0
+    "total_new": 25
   }
 }
