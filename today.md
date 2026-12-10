@@ -1,10 +1,18 @@
 # 每日归档 2026-12-10
 
-## ClaudeCode_自动加入_每日推荐 — 1 首
+## ClaudeCode_自动加入_每日推荐 — 9 首
 
 | # | 歌名 | 歌手 | 时长 |
 |---|------|------|------|
-| 1 | [散步](https://music.163.com/song?id=2756836726) | 张荣昊 | 3:47 |
+| 1 | [现在 你才不幸福](https://music.163.com/song?id=2036226011) | 张方钊 / KenRobb | 2:14 |
+| 2 | [Una Mattina Slap House](https://music.163.com/song?id=3428156635) | SMYE | 2:59 |
+| 3 | [idc.](https://music.163.com/song?id=3469323105) | Vincentz | 2:52 |
+| 4 | [空白p.2](https://music.163.com/song?id=3464922291) | YuKIluv7 | 2:26 |
+| 5 | [ふらふら](https://music.163.com/song?id=3456256052) | Saeran Foo | 2:09 |
+| 6 | [夏午旧梦](https://music.163.com/song?id=3389132308) | MT1990 | 3:49 |
+| 7 | [花日](https://music.163.com/song?id=2139294992) | CMJ | 2:09 |
+| 8 | [Montagem Nada Funk](https://music.163.com/song?id=3444402860) | Trispect | 1:36 |
+| 9 | [散步](https://music.163.com/song?id=2756836726) | 张荣昊 | 3:47 |
 
 ## ClaudeCode_自动加入_欧美私人订制 — 4 首
 
@@ -60,7 +68,7 @@
 | 20 | [Let It Fade](https://music.163.com/song?id=3427228621) | Shawn Yang | 2:58 |
 | 21 | [须臾的舒闲 Transient Tranquility](https://music.163.com/song?id=3411268918) | HOYO-MiX | 1:55 |
 
-> 今日共新增 40 首
+> 今日共新增 48 首
 
 ---
-自动生成于 2026-12-10 05:34 · netease-daily-sync
+自动生成于 2026-12-10 21:01 · netease-daily-sync
