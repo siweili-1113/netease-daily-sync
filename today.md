@@ -1,79 +1,69 @@
-# 每日归档 2026-12-12
+# 每日归档 2026-12-13
 
-## ClaudeCode_自动加入_每日推荐 — 16 首
-
-| # | 歌名 | 歌手 | 时长 |
-|---|------|------|------|
-| 1 | [Anachronism](https://music.163.com/song?id=36924574) | Crywolf | 5:35 |
-| 2 | [spring 3](https://music.163.com/song?id=3468483636) | sleepyyer / wuli | 2:30 |
-| 3 | [Rally House](https://music.163.com/song?id=2120338639) | Prod. DTM | 1:36 |
-| 4 | [Dive In](https://music.163.com/song?id=2662789828) | Vicetone / Welt | 2:22 |
-| 5 | [Good News](https://music.163.com/song?id=1344991678) | Apashe | 4:44 |
-| 6 | [Curse Of The Dreamer](https://music.163.com/song?id=2726256916) | John Michael Howell | 2:22 |
-| 7 | [Innocence](https://music.163.com/song?id=28013227) | Electric Youth | 3:54 |
-| 8 | [Gambit 险棋](https://music.163.com/song?id=3459318233) | 三Z-STUDIO / HOYO-MiX | 3:44 |
-| 9 | [Orbit](https://music.163.com/song?id=2759549822) | Koven / HALIENE | 3:57 |
-| 10 | [Going 4 Gold](https://music.163.com/song?id=2146946943) | Koda Kids / Black Prez | 2:11 |
-| 11 | [Кінець вже був](https://music.163.com/song?id=3368970583) | Do Sliz / SadSvit | 3:21 |
-| 12 | [a l w a y s y 0 u](https://music.163.com/song?id=3469007662) | STARSET | 4:54 |
-| 13 | [Shootout（心绞痛）](https://music.163.com/song?id=3338947206) | 99％ | 1:48 |
-| 14 | [Burn This Shit Down](https://music.163.com/song?id=3463963776) | Travis Scott | 4:20 |
-| 15 | [Go Easy (from GTAVI: The Album)](https://music.163.com/song?id=3463202353) | Dua Lipa / Grand Theft Auto VI | 3:11 |
-| 16 | [Whatever Happens](https://music.163.com/song?id=21178386) | Michael Jackson | 4:56 |
-
-## ClaudeCode_自动加入_欧美私人订制 — 1 首
+## ClaudeCode_自动加入_每日推荐 — 1 首
 
 | # | 歌名 | 歌手 | 时长 |
 |---|------|------|------|
-| 1 | [Sick Of Being Told](https://music.163.com/song?id=496543538) | Grace VanderWaal | 3:51 |
+| 1 | [Out of My Head](https://music.163.com/song?id=3464737706) | Kaeks | 2:56 |
 
-## ClaudeCode_自动加入_私人雷达 — 6 首
+## ClaudeCode_自动加入_欧美私人订制 — 3 首
 
 | # | 歌名 | 歌手 | 时长 |
 |---|------|------|------|
-| 1 | [隐](https://music.163.com/song?id=1362124362) | New One Studio | 3:15 |
-| 2 | [追逐水星](https://music.163.com/song?id=3448235701) | Mortal | 2:00 |
-| 3 | [i have no friends](https://music.163.com/song?id=3353192033) | s0rrow | 1:39 |
-| 4 | [雨中舞](https://music.163.com/song?id=2710575522) | Soulloom苏洛牧 | 2:31 |
-| 5 | [AM](https://music.163.com/song?id=2141628303) | T-Chenxi | 3:49 |
-| 6 | [无尽幸福](https://music.163.com/song?id=2699754024) | 凌晨一点的莱茵猫 / 二乘 | 2:09 |
+| 1 | [6 Nights](https://music.163.com/song?id=3336462273) | DaddyObito | 2:52 |
+| 2 | [California Dreaming](https://music.163.com/song?id=568626574) | The Mamas & the Papas | 2:37 |
+| 3 | [Somebody Else](https://music.163.com/song?id=29358857) | dirty freek | 4:25 |
+
+## ClaudeCode_自动加入_私人雷达 — 2 首
+
+| # | 歌名 | 歌手 | 时长 |
+|---|------|------|------|
+| 1 | [Lost And Found](https://music.163.com/song?id=3400901016) | MerrinZephyr | 3:15 |
+| 2 | [Time is Broken](https://music.163.com/song?id=3343576085) | 氟西汀海 | 3:03 |
 
 ## ClaudeCode_自动加入_时光雷达 — 9 首
 
 | # | 歌名 | 歌手 | 时长 |
 |---|------|------|------|
-| 1 | [Choose Me II](https://music.163.com/song?id=5083821) | Xilent | 4:27 |
-| 2 | [Brain Sludge](https://music.163.com/song?id=518895958) | Midnight Tyrannosaurus | 4:30 |
-| 3 | [Super Brooklyn [BQ Mix]](https://music.163.com/song?id=1299155) | Cocoa Brovaz, Mista Cheeks | 3:38 |
-| 4 | [Origins](https://music.163.com/song?id=452620949) | PhaseOne | 3:58 |
-| 5 | [Drifting Away](https://music.163.com/song?id=2628049336) | Vexento | 3:13 |
-| 6 | [Let Me Go (feat. Daisy Guttridge)](https://music.163.com/song?id=1338925373) | i_o / Tommy Trash / Daisy Guttridge | 3:26 |
-| 7 | [Us](https://music.163.com/song?id=515822113) | Cat naps / Pivot / kogane | 3:18 |
-| 8 | [Turning Out](https://music.163.com/song?id=431096715) | AJR | 4:21 |
-| 9 | [Chắc Ai Đó Sẽ Về](https://music.163.com/song?id=35528076) | Sơn Tùng M-TP | 4:44 |
+| 1 | [Night Rolls (Extended Mix)](https://music.163.com/song?id=404784241) | INSTRUM / Somni | 4:29 |
+| 2 | [Hold On To You (Extended Mix)](https://music.163.com/song?id=487590665) | Omnia / Danyka Nadeau | 4:57 |
+| 3 | [In My Head](https://music.163.com/song?id=1822176566) | Derivakat | 2:37 |
+| 4 | [Breathe](https://music.163.com/song?id=1371515134) | Static / Jacob Fitzgerald / leorinda | 4:53 |
+| 5 | [Feel The Fire (Original Mix)](https://music.163.com/song?id=32147009) | Eli & Fur | 5:05 |
+| 6 | [I know you're not but I hope you're thinking of the time we had together](https://music.163.com/song?id=405597047) | Xeuphoria | 3:54 |
+| 7 | [Acting](https://music.163.com/song?id=413812893) | Melodiesinfonie | 4:04 |
+| 8 | [紫罗兰盛放在荒原 溺死于深海](https://music.163.com/song?id=2138518695) | Hea2t | 1:39 |
+| 9 | [昔涟](https://music.163.com/song?id=3316968660) | 张韶涵 / HOYO-MiX | 3:06 |
 
-## ClaudeCode_自动加入_宝藏雷达 — 16 首
+## ClaudeCode_自动加入_宝藏雷达 — 23 首
 
 | # | 歌名 | 歌手 | 时长 |
 |---|------|------|------|
-| 1 | [神临](https://music.163.com/song?id=3466409414) | BUTON | 2:10 |
-| 2 | [spring 3](https://music.163.com/song?id=3468483636) | sleepyyer / wuli | 2:30 |
-| 3 | [*吻別](https://music.163.com/song?id=3463723573) | maksomnoi / 湯圓09 | 2:20 |
-| 4 | [窒息痛感](https://music.163.com/song?id=3463348940) | UM / 只是情绪交织 | 2:37 |
-| 5 | [it's me, it's verity](https://music.163.com/song?id=3460182907) | VOLT | 2:33 |
-| 6 | [鱼儿漫漫游](https://music.163.com/song?id=3466345450) | The Seer / X80 | 8:20 |
-| 7 | [WELCOME](https://music.163.com/song?id=3460803535) | IDK / Eminem / J Dilla | 2:42 |
-| 8 | [Without My Strings](https://music.163.com/song?id=3459743058) | Alec Benjamin | 3:10 |
-| 9 | [不散场的约定 (综艺《名侦探学院》第十季主题曲)](https://music.163.com/song?id=3459422047) | 文韬 / 齐思钧 / 何运晨 | 4:00 |
-| 10 | [The Lady In Red](https://music.163.com/song?id=3460094790) | 2hollis | 4:07 |
-| 11 | [三国传奇](https://music.163.com/song?id=414979012) | 西游乐队 | 4:53 |
-| 12 | [Old Me](https://music.163.com/song?id=1899408872) | Lil Peep / Harry Fraud | 2:24 |
-| 13 | [Easy](https://music.163.com/song?id=1300718818) | Sick Individuals / MPH | 3:08 |
-| 14 | [Car Radio](https://music.163.com/song?id=34557902) | twenty one pilots | 4:49 |
-| 15 | [Letting Go (feat. Alessandra)](https://music.163.com/song?id=2122667760) | Quadrant Shield Music | 3:12 |
-| 16 | [Funky Thing](https://music.163.com/song?id=27516165) | Thomaz Krauze | 6:14 |
+| 1 | [Sunlight In The Rain (Acoustic)](https://music.163.com/song?id=3466159528) | 石衍恺 | 4:42 |
+| 2 | [出走颂](https://music.163.com/song?id=3465592305) | 普阿山 / MoonJellies | 4:48 |
+| 3 | [Seer’s Dream](https://music.163.com/song?id=3466345442) | The Seer / X80 | 3:37 |
+| 4 | [记忆是唯一见你的方式](https://music.163.com/song?id=3463739267) | moli | 2:14 |
+| 5 | [只想](https://music.163.com/song?id=3467772828) | 张洢豪 | 3:55 |
+| 6 | [赐我告别的勇气](https://music.163.com/song?id=3461514861) | moli | 1:37 |
+| 7 | [the swirl ahead](https://music.163.com/song?id=3458986405) | Oklou / Rob | 3:16 |
+| 8 | [Re: Search (Original Mix)](https://music.163.com/song?id=484549506) | 动点 / 敌门 / 乐正绫 | 3:25 |
+| 9 | [Forever](https://music.163.com/song?id=1936062032) | Alison Wonderland | 3:14 |
+| 10 | [Short happy life](https://music.163.com/song?id=4061365) | Earphones | 3:15 |
+| 11 | [Find Somebody](https://music.163.com/song?id=1396178833) | Shavi | 2:48 |
+| 12 | [Cosmic Blaster](https://music.163.com/song?id=1325725665) | F-777 | 2:44 |
+| 13 | [对号入座](https://music.163.com/song?id=1326084876) | IAN-T | 2:13 |
+| 14 | [Come On](https://music.163.com/song?id=1390816930) | Red Monkey / Sanchez | 3:31 |
+| 15 | [Touch](https://music.163.com/song?id=526472698) | Kaivon / Pauline Herr | 3:47 |
+| 16 | [Ultima](https://music.163.com/song?id=1343449796) | Pixel Terror | 3:15 |
+| 17 | [glow](https://music.163.com/song?id=2625428986) | Fred again.. / Duskus / Four Tet | 7:33 |
+| 18 | [Fuzzy](https://music.163.com/song?id=509726833) | Poppy | 2:50 |
+| 19 | [Tuxedo Lightsaber Battle](https://music.163.com/song?id=41644515) | F-777 | 3:22 |
+| 20 | [Where The Love Goes (Extended Mix)](https://music.163.com/song?id=475264162) | Anjulie / Oskar Flood | 3:34 |
+| 21 | [Something New (Club Extended Mix)](https://music.163.com/song?id=30031302) | Axwell Λ Ingrosso | 5:30 |
+| 22 | [Jubilee Line](https://music.163.com/song?id=1457722290) | Wilbur | 3:06 |
+| 23 | [I Don't Know You Anymore](https://music.163.com/song?id=1446772702) | Lost Stars | 3:25 |
 
-> 今日共新增 48 首
+> 今日共新增 38 首
 
 ---
-自动生成于 2026-12-12 19:55 · netease-daily-sync
+自动生成于 2026-12-13 06:38 · netease-daily-sync
