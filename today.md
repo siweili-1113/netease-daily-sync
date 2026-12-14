@@ -1,14 +1,18 @@
 # 每日归档 2026-12-14
 
-## ClaudeCode_自动加入_每日推荐 — 5 首
+## ClaudeCode_自动加入_每日推荐 — 9 首
 
 | # | 歌名 | 歌手 | 时长 |
 |---|------|------|------|
-| 1 | [七宗罪·色欲](https://music.163.com/song?id=3454352927) | 所长sama | 1:50 |
-| 2 | [Luv.](https://music.163.com/song?id=1873488806) | SaioP | 2:48 |
-| 3 | [raining (feat. ナースロボ＿タイプＴ)](https://music.163.com/song?id=3325047851) | ariiol | 2:20 |
-| 4 | [【FREE】"Platform"Guitar Type Beat Prod By AmbroZ.](https://music.163.com/song?id=1445556187) | Ambroboi | 4:06 |
-| 5 | [Feeling（坚持）](https://music.163.com/song?id=3405552241) | T-Chenxi / BallyCash | 4:18 |
+| 1 | [不归女孩](https://music.163.com/song?id=1852937662) | Sunken Boat 沉舟乐队 | 3:42 |
+| 2 | [山沟沟的作家](https://music.163.com/song?id=3417845986) | FLOOD芙拉得 / yama亚麻 / Spawner刷怪笼 | 3:06 |
+| 3 | [忘不掉的你](https://music.163.com/song?id=1851652156) | h3R3 | 2:52 |
+| 4 | [潮濕的冬](https://music.163.com/song?id=3464203943) | 延续痛 | 3:00 |
+| 5 | [七宗罪·色欲](https://music.163.com/song?id=3454352927) | 所长sama | 1:50 |
+| 6 | [Luv.](https://music.163.com/song?id=1873488806) | SaioP | 2:48 |
+| 7 | [raining (feat. ナースロボ＿タイプＴ)](https://music.163.com/song?id=3325047851) | ariiol | 2:20 |
+| 8 | [【FREE】"Platform"Guitar Type Beat Prod By AmbroZ.](https://music.163.com/song?id=1445556187) | Ambroboi | 4:06 |
+| 9 | [Feeling（坚持）](https://music.163.com/song?id=3405552241) | T-Chenxi / BallyCash | 4:18 |
 
 ## ClaudeCode_自动加入_欧美私人订制 — 5 首
 
@@ -63,7 +67,7 @@
 | 18 | [Talismanic](https://music.163.com/song?id=403710326) | ATB | 5:30 |
 | 19 | [Leaving Serengeti](https://music.163.com/song?id=1397142506) | Ooyy | 3:05 |
 
-> 今日共新增 38 首
+> 今日共新增 42 首
 
 ---
-自动生成于 2026-12-14 06:07 · netease-daily-sync
+自动生成于 2026-12-14 18:05 · netease-daily-sync
