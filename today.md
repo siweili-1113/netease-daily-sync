@@ -1,81 +1,72 @@
-# 每日归档 2026-12-19
+# 每日归档 2026-12-20
 
-## ClaudeCode_自动加入_每日推荐 — 22 首
-
-| # | 歌名 | 歌手 | 时长 |
-|---|------|------|------|
-| 1 | [Speedboat Sunset [From GTAVI: Original Score]](https://music.163.com/song?id=3467940573) | Justice / Grand Theft Auto VI | 3:50 |
-| 2 | [Bloom of Youth](https://music.163.com/song?id=546730028) | VISUAL ARTS / Key | 2:28 |
-| 3 | [Street Hawk](https://music.163.com/song?id=1381368579) | Neon Nox | 4:07 |
-| 4 | [Ocean](https://music.163.com/song?id=1379772057) | VIVID / Emery Taylor | 3:09 |
-| 5 | [Byron is Dead](https://music.163.com/song?id=1940943829) | Hennessey | 3:35 |
-| 6 | [California Soul (Lincoln Lawyer Remix)](https://music.163.com/song?id=5038941) | Marlena Shaw | 3:09 |
-| 7 | [Us](https://music.163.com/song?id=515822113) | Cat naps / Pivot / kogane | 3:18 |
-| 8 | [Falling Fast (feat. GG Magree)](https://music.163.com/song?id=1990362385) | Seven Lions / GG Magree | 4:54 |
-| 9 | [Molly In The Club](https://music.163.com/song?id=3431771589) | Sophia Stel | 3:36 |
-| 10 | [Punish II](https://music.163.com/song?id=3465766760) | Ethel Cain | 8:35 |
-| 11 | [miss the good part.](https://music.163.com/song?id=3472127159) | DLSS | 2:31 |
-| 12 | [Click](https://music.163.com/song?id=3467723954) | yeule | 3:05 |
-| 13 | [Niu Shit](https://music.163.com/song?id=2165323176) | Tiehan | 5:19 |
-| 14 | [The Way To Infinity](https://music.163.com/song?id=1805036674) | Au5 | 5:26 |
-| 15 | [Sweatshirt](https://music.163.com/song?id=2034501083) | Patrick Hizon / EJEAN | 2:45 |
-| 16 | [scared for my life (prod. reaper)](https://music.163.com/song?id=481853511) | Scum | 2:40 |
-| 17 | [O.P.U.S.](https://music.163.com/song?id=1903478111) | Subtronics | 3:21 |
-| 18 | [On Me](https://music.163.com/song?id=3468921712) | Usher | 3:56 |
-| 19 | [风铃雨](https://music.163.com/song?id=2121097921) | 一颗狼星 / 庞图图 / will逊 | 3:18 |
-| 20 | [Calico Christmas](https://music.163.com/song?id=3469201940) | Lana Del Rey | 4:17 |
-| 21 | [K Like A Russian](https://music.163.com/song?id=3472074686) | Juice WRLD | 4:13 |
-| 22 | [When This Is Over](https://music.163.com/song?id=1881926182) | Dabin / NURKO / Donovan Woods | 3:02 |
-
-## ClaudeCode_自动加入_欧美私人订制 — 2 首
+## ClaudeCode_自动加入_每日推荐 — 9 首
 
 | # | 歌名 | 歌手 | 时长 |
 |---|------|------|------|
-| 1 | [Breathe](https://music.163.com/song?id=5253807) | Faith Hill | 4:10 |
-| 2 | [Gangsta Rap](https://music.163.com/song?id=4364481) | Tha Dogg Pound | 4:32 |
+| 1 | [Montagem pitty](https://music.163.com/song?id=3356975915) | 见过夏天P / 洛天依 | 1:38 |
+| 2 | [OC世界](https://music.163.com/song?id=3459377485) | 花烬_Phoenix | 1:37 |
+| 3 | [神姬](https://music.163.com/song?id=1981095072) | EinWil / Jayx | 3:43 |
+| 4 | [Won't Stop](https://music.163.com/song?id=1473767561) | J. Lisk | 2:30 |
+| 5 | [7-Shards](https://music.163.com/song?id=3413636873) | Tear Fanda | 3:21 |
+| 6 | [Memory Forever](https://music.163.com/song?id=531510001) | MöSS（阿脏） | 3:26 |
+| 7 | [榨季](https://music.163.com/song?id=3474185104) | 王云宏 | 3:38 |
+| 8 | [Ash 灰烬（《白银之城》灰姑娘印象曲）](https://music.163.com/song?id=3473301332) | 黄龄 / Vesper Sound | 3:29 |
+| 9 | [融化、于这盛夏的牢笼之中(Off Vocal)](https://music.163.com/song?id=553147942) | ACK / 灰澈 | 3:12 |
 
-## ClaudeCode_自动加入_私人雷达 — 3 首
-
-| # | 歌名 | 歌手 | 时长 |
-|---|------|------|------|
-| 1 | [STRUCT](https://music.163.com/song?id=2686252181) | UdieNnx | 1:47 |
-| 2 | [Sail](https://music.163.com/song?id=3935191) | AWOLNATION | 4:19 |
-| 3 | [Light That Fire](https://music.163.com/song?id=485964978) | Oh The Larceny | 2:19 |
-
-## ClaudeCode_自动加入_时光雷达 — 3 首
-
-| # | 歌名 | 歌手 | 时长 |
-|---|------|------|------|
-| 1 | [Through the Cellar Door](https://music.163.com/song?id=36872641) | Lanterns on the Lake | 2:56 |
-| 2 | [For All Eternity](https://music.163.com/song?id=1449511718) | Michael FK | 3:49 |
-| 3 | [Bach Gammon](https://music.163.com/song?id=1879648) | Richard Clayderman | 2:53 |
-
-## ClaudeCode_自动加入_宝藏雷达 — 20 首
+## ClaudeCode_自动加入_欧美私人订制 — 12 首
 
 | # | 歌名 | 歌手 | 时长 |
 |---|------|------|------|
-| 1 | [和一棵树做朋友](https://music.163.com/song?id=3462860130) | 李丁丁MIA AIM | 2:51 |
-| 2 | [Don't Forget Where You Came From](https://music.163.com/song?id=3472092765) | Imagine Dragons / Lil Baby | 3:14 |
-| 3 | [再唱梅花谣](https://music.163.com/song?id=3466307785) | 大川 | 2:28 |
-| 4 | [Hell Nah](https://music.163.com/song?id=3470714892) | Mez / J. Cole / Anderson .Paak | 4:31 |
-| 5 | [Burn This Shit Down](https://music.163.com/song?id=3463963776) | Travis Scott | 4:20 |
-| 6 | [SNOWMAN](https://music.163.com/song?id=3464808999) | 林家谦 | 3:01 |
-| 7 | [All I Want for Christmas Is You](https://music.163.com/song?id=3465171023) | Mariah Carey | 4:01 |
-| 8 | [Out of My Head](https://music.163.com/song?id=3464737706) | Kaeks | 2:56 |
-| 9 | [我说想见你](https://music.163.com/song?id=3468839725) | Fozik佛子克 | 3:29 |
-| 10 | [Love Is Not Enough](https://music.163.com/song?id=3461145086) | Project One / Headhunterz / Wildstylez | 3:05 |
-| 11 | [Interlude 2](https://music.163.com/song?id=3472074033) | 王菲 | 2:37 |
-| 12 | [鬧鬼快打 1115 house2 150 eminor](https://music.163.com/song?id=3468166288) | tusic23 | 2:14 |
-| 13 | [二环路北三段](https://music.163.com/song?id=3467368291) | 建坤YOUNG | 2:30 |
-| 14 | [Click](https://music.163.com/song?id=3467723954) | yeule | 3:05 |
-| 15 | [Bugs (Goldwave Edit)](https://music.163.com/song?id=425828219) | Goldwave / Patrick James | 3:51 |
-| 16 | [You Dont Know Me](https://music.163.com/song?id=1396178906) | MIMO / kastra / Raquel Castro | 3:29 |
-| 17 | [Haunted](https://music.163.com/song?id=1888546190) | STVN | 2:51 |
-| 18 | [Sensify Me](https://music.163.com/song?id=28753957) | Zimmer | 4:16 |
-| 19 | [Walpurgis Night](https://music.163.com/song?id=1891599137) | Xomu | 3:37 |
-| 20 | [Sex Appeal](https://music.163.com/song?id=26251499) | Maceo Plex | 6:49 |
+| 1 | [Come Around Me](https://music.163.com/song?id=1420972635) | Justin Bieber | 3:20 |
+| 2 | [Psycho, Pt. 2](https://music.163.com/song?id=440208643) | Russ | 2:41 |
+| 3 | [Payphone](https://music.163.com/song?id=4172700) | Maroon 5 / Wiz Khalifa | 3:52 |
+| 4 | [been loving](https://music.163.com/song?id=1890385695) | Mayten | 3:28 |
+| 5 | [In The Shadow Of The Sun](https://music.163.com/song?id=29412405) | Professor Green | 3:56 |
+| 6 | [Bella](https://music.163.com/song?id=1911798963) | Static & Ben El / 24kGoldn | 2:42 |
+| 7 | [Who Not to Love](https://music.163.com/song?id=1443592187) | Meg Smith | 3:05 |
+| 8 | [Old Me](https://music.163.com/song?id=1899408872) | Lil Peep / Harry Fraud | 2:24 |
+| 9 | [this is what falling in love feels like](https://music.163.com/song?id=1875935559) | JVKE | 2:00 |
+| 10 | [make up your mind](https://music.163.com/song?id=2621192594) | mj apanay | 3:25 |
+| 11 | [Starboy (Sonny Alven Sunday Mix)](https://music.163.com/song?id=458231428) | Sonny Alven / The Weeknd | 4:01 |
+| 12 | [Friends](https://music.163.com/song?id=1931838293) | Emma Lov / Loote / JORDY | 2:50 |
 
-> 今日共新增 50 首
+## ClaudeCode_自动加入_私人雷达 — 1 首
+
+| # | 歌名 | 歌手 | 时长 |
+|---|------|------|------|
+| 1 | [缸](https://music.163.com/song?id=2046562196) | 草东没有派对 | 3:06 |
+
+## ClaudeCode_自动加入_时光雷达 — 1 首
+
+| # | 歌名 | 歌手 | 时长 |
+|---|------|------|------|
+| 1 | [Successful Person](https://music.163.com/song?id=1335440373) | Dio Deer | 3:01 |
+
+## ClaudeCode_自动加入_宝藏雷达 — 18 首
+
+| # | 歌名 | 歌手 | 时长 |
+|---|------|------|------|
+| 1 | [我滚了](https://music.163.com/song?id=3468206728) | 4444 | 1:33 |
+| 2 | [销声匿迹 (feat. hpsb & jackzebra)](https://music.163.com/song?id=3460924576) | rubenmccarter / hpsb / jackzebra | 4:28 |
+| 3 | [砚上珠](https://music.163.com/song?id=3462072298) | 代露娃 / 赖伟明 | 3:32 |
+| 4 | [Narcissist](https://music.163.com/song?id=3463445685) | Tommy Richman / Viuta | 2:58 |
+| 5 | [Outside](https://music.163.com/song?id=1389297339) | Koda | 2:13 |
+| 6 | [Breath](https://music.163.com/song?id=479029302) | K-M-E | 2:19 |
+| 7 | [Drop Dead](https://music.163.com/song?id=1464218457) | Holly Humberstone | 2:57 |
+| 8 | [It's like a dream](https://music.163.com/song?id=2161275962) | GAV | 3:03 |
+| 9 | [Something Strange](https://music.163.com/song?id=1322459854) | Haley Reinhart / Vicetone | 3:09 |
+| 10 | [Ready Let's Go](https://music.163.com/song?id=1418880389) | DARKMINDS | 2:04 |
+| 11 | [Remember](https://music.163.com/song?id=1881926190) | Dabin / Noelle Johnson | 3:31 |
+| 12 | [Take Me Home](https://music.163.com/song?id=3387251210) | Akmmer / ElliotJohn / Alita | 4:23 |
+| 13 | [For All Eternity](https://music.163.com/song?id=1449511718) | Michael FK | 3:49 |
+| 14 | [Fate (命中注定)](https://music.163.com/song?id=2668699552) | STRlighT / DreamRecD | 4:14 |
+| 15 | [November](https://music.163.com/song?id=2640559932) | KeepUsYoung | 3:08 |
+| 16 | [Sail Away](https://music.163.com/song?id=426852440) | Luka Krajina | 3:24 |
+| 17 | [Boss Theme](https://music.163.com/song?id=408440602) | HyperDuck SoundWorks | 1:38 |
+| 18 | [Konichiwa](https://music.163.com/song?id=2161308184) | Rocket Jr | 2:23 |
+
+> 今日共新增 41 首
 
 ---
-自动生成于 2026-12-19 20:40 · netease-daily-sync
+自动生成于 2026-12-20 09:16 · netease-daily-sync
