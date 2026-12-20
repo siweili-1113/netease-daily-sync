@@ -1,18 +1,21 @@
 # 每日归档 2026-12-20
 
-## ClaudeCode_自动加入_每日推荐 — 9 首
+## ClaudeCode_自动加入_每日推荐 — 12 首
 
 | # | 歌名 | 歌手 | 时长 |
 |---|------|------|------|
-| 1 | [Montagem pitty](https://music.163.com/song?id=3356975915) | 见过夏天P / 洛天依 | 1:38 |
-| 2 | [OC世界](https://music.163.com/song?id=3459377485) | 花烬_Phoenix | 1:37 |
-| 3 | [神姬](https://music.163.com/song?id=1981095072) | EinWil / Jayx | 3:43 |
-| 4 | [Won't Stop](https://music.163.com/song?id=1473767561) | J. Lisk | 2:30 |
-| 5 | [7-Shards](https://music.163.com/song?id=3413636873) | Tear Fanda | 3:21 |
-| 6 | [Memory Forever](https://music.163.com/song?id=531510001) | MöSS（阿脏） | 3:26 |
-| 7 | [榨季](https://music.163.com/song?id=3474185104) | 王云宏 | 3:38 |
-| 8 | [Ash 灰烬（《白银之城》灰姑娘印象曲）](https://music.163.com/song?id=3473301332) | 黄龄 / Vesper Sound | 3:29 |
-| 9 | [融化、于这盛夏的牢笼之中(Off Vocal)](https://music.163.com/song?id=553147942) | ACK / 灰澈 | 3:12 |
+| 1 | [你走](https://music.163.com/song?id=558071673) | 松紧先生 李宗锦 | 4:04 |
+| 2 | [宝船](https://music.163.com/song?id=3451003254) | DOUDOU / 燕云十六声 | 3:52 |
+| 3 | [乐色车](https://music.163.com/song?id=1888390007) | 回春丹 | 4:26 |
+| 4 | [Montagem pitty](https://music.163.com/song?id=3356975915) | 见过夏天P / 洛天依 | 1:38 |
+| 5 | [OC世界](https://music.163.com/song?id=3459377485) | 花烬_Phoenix | 1:37 |
+| 6 | [神姬](https://music.163.com/song?id=1981095072) | EinWil / Jayx | 3:43 |
+| 7 | [Won't Stop](https://music.163.com/song?id=1473767561) | J. Lisk | 2:30 |
+| 8 | [7-Shards](https://music.163.com/song?id=3413636873) | Tear Fanda | 3:21 |
+| 9 | [Memory Forever](https://music.163.com/song?id=531510001) | MöSS（阿脏） | 3:26 |
+| 10 | [榨季](https://music.163.com/song?id=3474185104) | 王云宏 | 3:38 |
+| 11 | [Ash 灰烬（《白银之城》灰姑娘印象曲）](https://music.163.com/song?id=3473301332) | 黄龄 / Vesper Sound | 3:29 |
+| 12 | [融化、于这盛夏的牢笼之中(Off Vocal)](https://music.163.com/song?id=553147942) | ACK / 灰澈 | 3:12 |
 
 ## ClaudeCode_自动加入_欧美私人订制 — 12 首
 
@@ -66,7 +69,7 @@
 | 17 | [Boss Theme](https://music.163.com/song?id=408440602) | HyperDuck SoundWorks | 1:38 |
 | 18 | [Konichiwa](https://music.163.com/song?id=2161308184) | Rocket Jr | 2:23 |
 
-> 今日共新增 41 首
+> 今日共新增 44 首
 
 ---
-自动生成于 2026-12-20 09:16 · netease-daily-sync
+自动生成于 2026-12-20 20:46 · netease-daily-sync
