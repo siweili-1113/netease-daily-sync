@@ -1,77 +1,78 @@
-# 每日归档 2026-12-24
+# 每日归档 2026-12-25
 
-## ClaudeCode_自动加入_每日推荐 — 17 首
-
-| # | 歌名 | 歌手 | 时长 |
-|---|------|------|------|
-| 1 | [Lowlife](https://music.163.com/song?id=1448162422) | Neck Deep | 3:09 |
-| 2 | [Pretty Boy](https://music.163.com/song?id=2070135598) | LÉON | 3:51 |
-| 3 | [Move to the Rhythm](https://music.163.com/song?id=1475959148) | spring gang / Ebba | 3:05 |
-| 4 | [город](https://music.163.com/song?id=1905095404) | corn wave | 3:47 |
-| 5 | [Signal Code](https://music.163.com/song?id=3453221523) | CLV / Oscar Yuan / luminate | 4:15 |
-| 6 | [Hold You Down](https://music.163.com/song?id=535603927) | Will Grands | 3:15 |
-| 7 | [Smoke Filled Room (Edeema Remix)](https://music.163.com/song?id=402073474) | Edeema / Mako | 3:27 |
-| 8 | [I Don't Care](https://music.163.com/song?id=1361747558) | dwsdmusic | 4:04 |
-| 9 | [Rainy Days](https://music.163.com/song?id=1832754866) | Vintage, Alf Wardhana | 3:35 |
-| 10 | [Letters in December](https://music.163.com/song?id=1396551519) | Powfu / Rxseboy | 2:30 |
-| 11 | [Never Go Back](https://music.163.com/song?id=2076013240) | yetep / Afinity / Micah Martin | 3:18 |
-| 12 | [this is what slow dancing feels like](https://music.163.com/song?id=2144934368) | JVKE | 2:25 |
-| 13 | [REVELATION](https://music.163.com/song?id=3474070041) | Aiobahn +81 | 1:35 |
-| 14 | [Water Pulls Toward The Stone](https://music.163.com/song?id=3428325625) | krysliang | 2:54 |
-| 15 | [Real Enough to Keep](https://music.163.com/song?id=3433499295) | TimeSpaceString | 2:58 |
-| 16 | [December Love](https://music.163.com/song?id=3467828455) | Sean Ven | 3:36 |
-| 17 | [Spilled Juice](https://music.163.com/song?id=3428245890) | NVGUI | 2:44 |
-
-## ClaudeCode_自动加入_欧美私人订制 — 1 首
+## ClaudeCode_自动加入_每日推荐 — 16 首
 
 | # | 歌名 | 歌手 | 时长 |
 |---|------|------|------|
-| 1 | [In My Head](https://music.163.com/song?id=1993315361) | Juice WRLD | 3:12 |
+| 1 | [I Will Wait For You](https://music.163.com/song?id=3470852988) | The Chainsmokers | 3:34 |
+| 2 | [草原残梦](https://music.163.com/song?id=2633116728) | 周佳亮 / HAnks | 2:58 |
+| 3 | [Promise of under the sea](https://music.163.com/song?id=2135800349) | SumaiLight | 3:12 |
+| 4 | [雨眠](https://music.163.com/song?id=2635546743) | Hea2t | 2:12 |
+| 5 | [shearwater(水薙鸟)](https://music.163.com/song?id=3469757162) | 春野杉卉 | 3:02 |
+| 6 | [我去画中取月光](https://music.163.com/song?id=2001464719) | 兰音Reine | 3:04 |
+| 7 | [Lover Girl](https://music.163.com/song?id=2717750176) | Laufey | 2:44 |
+| 8 | [Starlit Stroll](https://music.163.com/song?id=2651854684) | 灵魂配乐师 | 2:04 |
+| 9 | [Stray.wav](https://music.163.com/song?id=2709261302) | $uNDOWN | 1:42 |
+| 10 | [streetlights](https://music.163.com/song?id=3329571919) | R0ZII | 1:53 |
+| 11 | [Stars Get Lonely](https://music.163.com/song?id=3459356843) | Lunak | 3:20 |
+| 12 | [Smoking Cherry](https://music.163.com/song?id=2668362493) | Carpetman | 4:40 |
+| 13 | [Fossils](https://music.163.com/song?id=2128096788) | acloudyskye | 3:21 |
+| 14 | [Ends up in silence](https://music.163.com/song?id=1964383155) | 杨杏仁Aries / 樊音悦动 | 2:21 |
+| 15 | [Молодість](https://music.163.com/song?id=1901929565) | SadSvit | 2:30 |
+| 16 | [This Time](https://music.163.com/song?id=467595413) | Paul & Friends / Elsa | 2:48 |
 
-## ClaudeCode_自动加入_私人雷达 — 1 首
+## ClaudeCode_自动加入_欧美私人订制 — 4 首
 
 | # | 歌名 | 歌手 | 时长 |
 |---|------|------|------|
-| 1 | [next to you](https://music.163.com/song?id=2640423642) | JVKE | 2:34 |
+| 1 | [My Only Vice (feat. The Weeknd)](https://music.163.com/song?id=3471602054) | Justice / The Weeknd / Grand Theft Auto VI | 4:59 |
+| 2 | [Spell](https://music.163.com/song?id=36569401) | Sihar | 3:08 |
+| 3 | [All Alone (Original Mix)](https://music.163.com/song?id=488641711) | Venemy / Alexandra | 3:03 |
+| 4 | [maybeImtoblame](https://music.163.com/song?id=2665462995) | 兰梓歌 | 1:35 |
+
+## ClaudeCode_自动加入_私人雷达 — 2 首
+
+| # | 歌名 | 歌手 | 时长 |
+|---|------|------|------|
+| 1 | [落幕曲](https://music.163.com/song?id=3462645337) | 银河小鱼 | 2:09 |
+| 2 | [Can't Help Falling in Love](https://music.163.com/song?id=411349945) | Haley Reinhart | 2:53 |
 
 ## ClaudeCode_自动加入_时光雷达 — 9 首
 
 | # | 歌名 | 歌手 | 时长 |
 |---|------|------|------|
-| 1 | [China-Shangqiu](https://music.163.com/song?id=508291507) | CHOWSRAYYA | 3:21 |
-| 2 | [Heaven On Earth](https://music.163.com/song?id=35403508) | Steve Aoki / Sherry St.Germain | 3:48 |
-| 3 | [Upside Down](https://music.163.com/song?id=399354973) | Whispa | 2:20 |
-| 4 | [Hover](https://music.163.com/song?id=478731256) | Icehunt / Helen Tess | 4:06 |
-| 5 | [Wanderlust](https://music.163.com/song?id=1396568200) | Nomyn | 3:50 |
-| 6 | [Timber](https://music.163.com/song?id=28729423) | Pitbull / Kesha | 3:25 |
-| 7 | [晚安](https://music.163.com/song?id=1359356908) | 颜人中 | 4:49 |
-| 8 | [Cala Contigo](https://music.163.com/song?id=33705347) | Steen Thottrupp | 4:49 |
-| 9 | [Separated](https://music.163.com/song?id=2751227117) | Jaydon | 3:23 |
+| 1 | [极恶都市](https://music.163.com/song?id=570340213) | 夏日入侵企画 | 4:28 |
+| 2 | [找到你](https://music.163.com/song?id=2117515534) | 胡夏 | 4:28 |
+| 3 | [穿校服的你](https://music.163.com/song?id=1404734714) | 盛荔 | 4:21 |
+| 4 | [My Whole Life](https://music.163.com/song?id=1398018854) | Sam Be Yourself | 2:42 |
+| 5 | [Glimmer](https://music.163.com/song?id=36664683) | Liquid Cinema | 2:58 |
+| 6 | [Harder](https://music.163.com/song?id=427542480) | Dante Klein | 2:52 |
+| 7 | [Sun Dancing](https://music.163.com/song?id=21829838) | Tony O'Connor | 7:51 |
+| 8 | [Pale Moonlight](https://music.163.com/song?id=3463691189) | 宋骏宇 / S1ent | 2:16 |
+| 9 | [玫瑰少年](https://music.163.com/song?id=1498723813) | 龚明威 | 4:00 |
 
-## ClaudeCode_自动加入_宝藏雷达 — 18 首
+## ClaudeCode_自动加入_宝藏雷达 — 16 首
 
 | # | 歌名 | 歌手 | 时长 |
 |---|------|------|------|
-| 1 | [Cuffin SZN](https://music.163.com/song?id=3466199525) | 6LACK | 3:17 |
-| 2 | [钻石泪钻石血](https://music.163.com/song?id=3470667891) | 斑比Bambii | 2:17 |
-| 3 | [You gotme](https://music.163.com/song?id=3467408570) | My Car / GuTs  / veks  | 2:09 |
-| 4 | [Just Begin](https://music.163.com/song?id=3468789430) | PSY.P | 3:09 |
-| 5 | [Soft Resonance](https://music.163.com/song?id=3471339213) | SVAN | 2:37 |
-| 6 | [小众易怒点](https://music.163.com/song?id=3471387120) | OWEN欧阳子文 | 2:47 |
-| 7 | [Granted (From "High School Musical: The Musical: The Series (Season 2)")](https://music.163.com/song?id=1850176348) | Olivia Rodrigo | 2:34 |
-| 8 | [Call Me A Spaceman (Radio Edit)](https://music.163.com/song?id=27712441) | Hardwell / mitch crown | 3:11 |
-| 9 | [Chou Wasabi (ConKi Edit)](https://music.163.com/song?id=33682471) | ConKi / Julien Doré / Micky Green | 4:13 |
-| 10 | [20th Century Boy](https://music.163.com/song?id=24779235) | T. Rex | 3:37 |
-| 11 | [Cellophane (So Cruel)](https://music.163.com/song?id=31517866) | Miami Horror / Aaron Tiem / Gavin Turek | 4:25 |
-| 12 | [Strangers (Original Mix)](https://music.163.com/song?id=461518828) | Tritonal | 3:35 |
-| 13 | [Moonlight](https://music.163.com/song?id=437292360) | Seffy | 4:28 |
-| 14 | [Longer version of the track -Duty Calls-](https://music.163.com/song?id=422977933) | Various Artists | 3:02 |
-| 15 | [Muscle Memory](https://music.163.com/song?id=2072745940) | Kamille / Nile Rodgers | 3:31 |
-| 16 | [The Girl Of Your Dreams](https://music.163.com/song?id=3447355119) | Ashe | 3:07 |
-| 17 | [Into Orbit](https://music.163.com/song?id=409931555) | Audiofire Studios | 3:50 |
-| 18 | [Times Are Changing](https://music.163.com/song?id=3452771776) | PROJECT ACES / Jon Underdown / Steven Mcnair | 5:01 |
+| 1 | [Back To The Moment](https://music.163.com/song?id=3466518998) | Sub Zero Project | 3:09 |
+| 2 | [救救我吧上帝](https://music.163.com/song?id=3466409379) | 杨羊烊 | 3:07 |
+| 3 | [情绪解离](https://music.163.com/song?id=3469290285) | UM | 2:05 |
+| 4 | [饿醒的我们](https://music.163.com/song?id=3468651014) | 徐佳莹 | 3:29 |
+| 5 | [世界赛](https://music.163.com/song?id=3474527661) | 迪诺哥 | 2:55 |
+| 6 | [Circle Bug Dance (Hardtekk)](https://music.163.com/song?id=3469482878) | PANDEMXNIUM | 1:30 |
+| 7 | [Drown](https://music.163.com/song?id=1459376115) | Lecrae / John Legend | 3:20 |
+| 8 | [two of a kind](https://music.163.com/song?id=496617218) | AVALON | 2:24 |
+| 9 | [Bold As Love](https://music.163.com/song?id=1477123) | Jimi Hendrix | 7:08 |
+| 10 | [Train Enthusiast Enthusiast](https://music.163.com/song?id=1924691359) | Tom Rosenthal | 4:23 |
+| 11 | [Om Kumara Mantra (Innocence)](https://music.163.com/song?id=28246384) | Deva Premal / Miten | 10:27 |
+| 12 | [Voices Of Peace](https://music.163.com/song?id=1217802) | Dan Gibson | 6:30 |
+| 13 | [Looking Forward to the Past](https://music.163.com/song?id=522444763) | Tommy Emmanuel / Rodney Crowell | 4:25 |
+| 14 | [Anything Goes](https://music.163.com/song?id=2038146) | T-Connection | 5:10 |
+| 15 | [Daddy's Little Monsters](https://music.163.com/song?id=461167030) | TryHardNinja / Jordan Lacore | 3:38 |
+| 16 | [Payphone](https://music.163.com/song?id=1849851180) | Maroon 5 / Wiz Khalifa | 3:53 |
 
-> 今日共新增 46 首
+> 今日共新增 47 首
 
 ---
-自动生成于 2026-12-24 22:26 · netease-daily-sync
+自动生成于 2026-12-25 10:41 · netease-daily-sync
