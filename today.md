@@ -1,13 +1,17 @@
 # 每日归档 2026-12-27
 
-## ClaudeCode_自动加入_每日推荐 — 4 首
+## ClaudeCode_自动加入_每日推荐 — 8 首
 
 | # | 歌名 | 歌手 | 时长 |
 |---|------|------|------|
-| 1 | [秋色](https://music.163.com/song?id=3407930788) | 463XIII | 2:50 |
-| 2 | [浮游天地](https://music.163.com/song?id=1958150904) | NEHCA | 5:01 |
-| 3 | [freaks](https://music.163.com/song?id=2095514588) | zoolor | 2:59 |
-| 4 | [Love tonight](https://music.163.com/song?id=3445823378) | NCTM / SHSK / GuTs | 1:50 |
+| 1 | [唯你真](https://music.163.com/song?id=3460119639) | 灰小灰 | 3:03 |
+| 2 | [武家坡2021](https://music.163.com/song?id=1891431677) | 龍猛寺寬度 | 4:23 |
+| 3 | [我本将心向明月](https://music.163.com/song?id=1964850580) | 王朝1982 / 朱旭BooBoo | 3:41 |
+| 4 | [山神](https://music.163.com/song?id=3467117460) | Bethybai | 4:18 |
+| 5 | [秋色](https://music.163.com/song?id=3407930788) | 463XIII | 2:50 |
+| 6 | [浮游天地](https://music.163.com/song?id=1958150904) | NEHCA | 5:01 |
+| 7 | [freaks](https://music.163.com/song?id=2095514588) | zoolor | 2:59 |
+| 8 | [Love tonight](https://music.163.com/song?id=3445823378) | NCTM / SHSK / GuTs | 1:50 |
 
 ## ClaudeCode_自动加入_欧美私人订制 — 5 首
 
@@ -67,7 +71,7 @@
 | 17 | [Four Little Diamonds](https://music.163.com/song?id=5052227) | Electric Light Orchestra | 4:05 |
 | 18 | [CHINA-7](https://music.163.com/song?id=556801624) | Sand | 3:41 |
 
-> 今日共新增 42 首
+> 今日共新增 46 首
 
 ---
-自动生成于 2026-12-27 09:46 · netease-daily-sync
+自动生成于 2026-12-27 21:51 · netease-daily-sync
