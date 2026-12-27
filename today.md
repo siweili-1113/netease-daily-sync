@@ -1,62 +1,73 @@
-# 每日归档 2026-12-26
+# 每日归档 2026-12-27
 
-## ClaudeCode_自动加入_每日推荐 — 7 首
-
-| # | 歌名 | 歌手 | 时长 |
-|---|------|------|------|
-| 1 | [Stand Up (Reach For The Sky)](https://music.163.com/song?id=2511826) | Delegation | 4:52 |
-| 2 | [The Best Of Me](https://music.163.com/song?id=1329938686) | Dion Timmer / The Arcturians | 4:33 |
-| 3 | [破晓于繁城之上 Daybreak over Metropolis](https://music.163.com/song?id=3676353338) | 鸣潮先约电台 / jixwang / mpi | 3:18 |
-| 4 | [年上男](https://music.163.com/song?id=3474556028) | 迪诺哥 | 2:03 |
-| 5 | [Be Right There](https://music.163.com/song?id=1840887380) | Fly By Midnight | 3:13 |
-| 6 | [河流](https://music.163.com/song?id=2081795112) | 蛙池 | 4:00 |
-| 7 | [magnolia](https://music.163.com/song?id=494642794) | keshi | 2:19 |
-
-## ClaudeCode_自动加入_欧美私人订制 — 3 首
+## ClaudeCode_自动加入_每日推荐 — 4 首
 
 | # | 歌名 | 歌手 | 时长 |
 |---|------|------|------|
-| 1 | [don't go to bed one day i'll be fine](https://music.163.com/song?id=1303027514) | otterpop | 2:40 |
-| 2 | [Heartbroken](https://music.163.com/song?id=1371335838) | smushh | 2:38 |
-| 3 | [I Don't Know (Sped Up)](https://music.163.com/song?id=2758607530) | Veylow | 2:56 |
+| 1 | [秋色](https://music.163.com/song?id=3407930788) | 463XIII | 2:50 |
+| 2 | [浮游天地](https://music.163.com/song?id=1958150904) | NEHCA | 5:01 |
+| 3 | [freaks](https://music.163.com/song?id=2095514588) | zoolor | 2:59 |
+| 4 | [Love tonight](https://music.163.com/song?id=3445823378) | NCTM / SHSK / GuTs | 1:50 |
+
+## ClaudeCode_自动加入_欧美私人订制 — 5 首
+
+| # | 歌名 | 歌手 | 时长 |
+|---|------|------|------|
+| 1 | [Wasted](https://music.163.com/song?id=574945270) | Juice WRLD / Lil Uzi Vert | 4:18 |
+| 2 | [Let Go](https://music.163.com/song?id=1333336513) | Beau Young Prince | 2:57 |
+| 3 | [Gotta Have You](https://music.163.com/song?id=19572271) | The Weepies | 3:19 |
+| 4 | [Holiday Crasher (Club Mix)](https://music.163.com/song?id=488952714) | Future Mind | 5:42 |
+| 5 | [Drag Me Down](https://music.163.com/song?id=1390417492) | TRA$H | 2:24 |
 
 ## ClaudeCode_自动加入_私人雷达 — 1 首
 
 | # | 歌名 | 歌手 | 时长 |
 |---|------|------|------|
-| 1 | [Shadow of the Sun](https://music.163.com/song?id=1949606307) | Lyan | 2:17 |
+| 1 | [Falling Down into Dreamland](https://music.163.com/song?id=3468204021) | 塞壬唱片-MSR / MossyStone / 留声音乐 | 2:08 |
 
-## ClaudeCode_自动加入_时光雷达 — 1 首
-
-| # | 歌名 | 歌手 | 时长 |
-|---|------|------|------|
-| 1 | [Where You Are (feat. Quilla)](https://music.163.com/song?id=31311074) | Various Artists | 4:44 |
-
-## ClaudeCode_自动加入_宝藏雷达 — 19 首
+## ClaudeCode_自动加入_时光雷达 — 14 首
 
 | # | 歌名 | 歌手 | 时长 |
 |---|------|------|------|
-| 1 | [朴宰凡](https://music.163.com/song?id=3474526743) | 迪诺哥 | 2:20 |
-| 2 | [归兮归兮（恨天地）](https://music.163.com/song?id=3470407102) | 倪浩毅 / 姜洄 | 2:50 |
-| 3 | [shearwater(水薙鸟)](https://music.163.com/song?id=3469757162) | 春野杉卉 | 3:02 |
-| 4 | [会记得我几分呢](https://music.163.com/song?id=3467894443) | moli | 1:33 |
-| 5 | [未接通话](https://music.163.com/song?id=3467601457) | 像素雨 | 1:48 |
-| 6 | [懒得](https://music.163.com/song?id=3471713763) | 供销社乐队 | 3:11 |
-| 7 | [Idek](https://music.163.com/song?id=3471849371) | 珂拉琪 Collage | 4:38 |
-| 8 | [纽岳市（YYC）](https://music.163.com/song?id=3674966157) | 李晨曦Chrisulous | 3:01 |
-| 9 | [泪比爱多](https://music.163.com/song?id=3471363250) | 阴雨天 / 忧郁日记本 | 1:34 |
-| 10 | [魂断蓝桥](https://music.163.com/song?id=3472127581) | XMASwu(吴骜) | 2:18 |
-| 11 | [Concerto Grosso No. 7 In D Major, Op. 6: III. Andante largo](https://music.163.com/song?id=539506644) | I Musici / Arcangelo Corelli | 3:14 |
-| 12 | [Steal My Thunder](https://music.163.com/song?id=556030104) | Keith Urban | 7:16 |
-| 13 | [I Miss You](https://music.163.com/song?id=3555141) | Sarah Engels | 3:27 |
-| 14 | [RENTAL](https://music.163.com/song?id=524003421) | BROCKHAMPTON | 3:33 |
-| 15 | [Falling](https://music.163.com/song?id=2653043005) | 原子邦妮 | 4:54 |
-| 16 | [Ask](https://music.163.com/song?id=557583266) | L3V3LS | 4:24 |
-| 17 | [Slt (From "A Silent Voice")](https://music.163.com/song?id=1445439832) | Pandellon | 2:29 |
-| 18 | [Starcrash](https://music.163.com/song?id=479223420) | Feed Me | 6:23 |
-| 19 | [寒潮之下 Eternal Freeze](https://music.163.com/song?id=2045806406) | HOYO-MiX | 1:42 |
+| 1 | [To Be Yours (feat. Claud)](https://music.163.com/song?id=2030602608) | ODESZA / Claud | 3:31 |
+| 2 | [Believe It (Radio Edit)](https://music.163.com/song?id=3202590) | Spencer & Hill / Nadia Ali | 3:17 |
+| 3 | [C’Mon This](https://music.163.com/song?id=3334846) | Noferini | 3:53 |
+| 4 | [Bromance (VAVO & Steve Reece 2K15 Reboot)](https://music.163.com/song?id=399341176) | Avicii / Steve Reece / VAVO | 3:54 |
+| 5 | [Cyberworld](https://music.163.com/song?id=28853263) | X-Ray Dog | 3:21 |
+| 6 | [Who We Used To Know](https://music.163.com/song?id=1450887396) | Chris James | 3:22 |
+| 7 | [Someday (Extended Mix)](https://music.163.com/song?id=449824542) | Latroit / Lliam | 4:51 |
+| 8 | [云の遐想](https://music.163.com/song?id=1948796033) | Slim Fey | 2:35 |
+| 9 | [First of the Year (TYNAN Flip)](https://music.163.com/song?id=528272312) | TYNAN / Skrillex | 3:39 |
+| 10 | [Red House](https://music.163.com/song?id=2622331) | Frank Marino / Mahogany Rush | 12:11 |
+| 11 | [Take Me](https://music.163.com/song?id=1329122075) | William Black / Matte / RUNN | 3:12 |
+| 12 | [All I See](https://music.163.com/song?id=2063087276) | Last Heroes / Crywolf | 2:15 |
+| 13 | [Wishes](https://music.163.com/song?id=1352105685) | Grant / McCall | 4:01 |
+| 14 | [You Were Loved](https://music.163.com/song?id=1932152254) | Gryffin / OneRepublic | 3:42 |
 
-> 今日共新增 31 首
+## ClaudeCode_自动加入_宝藏雷达 — 18 首
+
+| # | 歌名 | 歌手 | 时长 |
+|---|------|------|------|
+| 1 | [爱里](https://music.163.com/song?id=3473793614) | 单依纯 | 3:23 |
+| 2 | [忘本 Lost Myself](https://music.163.com/song?id=3468789432) | PSY.P | 3:00 |
+| 3 | [自有频率](https://music.163.com/song?id=3472210050) | 言和 | 3:21 |
+| 4 | [Iced Tea (feat. Kkoori)](https://music.163.com/song?id=3464819122) | Kirara Magic | 3:38 |
+| 5 | [P.S. I Love You (From How I Met Your Mother)](https://music.163.com/song?id=440411695) | Robin Sparkles | 2:34 |
+| 6 | [Romans](https://music.163.com/song?id=25899671) | Adam Walicki | 1:57 |
+| 7 | [Finale](https://music.163.com/song?id=464508714) | 'Come From Away' Company / Joel Hatch | 3:29 |
+| 8 | [Runnin](https://music.163.com/song?id=519913383) | Rose Gold / James Fauntleroy | 3:19 |
+| 9 | [Details](https://music.163.com/song?id=18319540) | Robert Downey Jr. | 3:59 |
+| 10 | [MIDNIGHT LOVER](https://music.163.com/song?id=26386388) | Dusty | 4:18 |
+| 11 | [Forever](https://music.163.com/song?id=3322221480) | Pig Stinki | 3:17 |
+| 12 | [Every Day](https://music.163.com/song?id=1403136097) | Gamma Skies / Milva | 3:11 |
+| 13 | [Forget crying](https://music.163.com/song?id=510394921) | Evanti3s | 2:54 |
+| 14 | [Leave a Message](https://music.163.com/song?id=2159536800) | a!ka | 4:23 |
+| 15 | [Revenge With A Vengeance](https://music.163.com/song?id=29222491) | Jamie Christopherson | 1:46 |
+| 16 | [He Gets Me So High](https://music.163.com/song?id=1834480414) | beabadoobee | 2:45 |
+| 17 | [Four Little Diamonds](https://music.163.com/song?id=5052227) | Electric Light Orchestra | 4:05 |
+| 18 | [CHINA-7](https://music.163.com/song?id=556801624) | Sand | 3:41 |
+
+> 今日共新增 42 首
 
 ---
-自动生成于 2026-12-26 21:37 · netease-daily-sync
+自动生成于 2026-12-27 09:46 · netease-daily-sync
