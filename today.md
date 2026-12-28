@@ -1,77 +1,49 @@
-# 每日归档 2026-12-27
+# 每日归档 2026-12-28
 
-## ClaudeCode_自动加入_每日推荐 — 8 首
-
-| # | 歌名 | 歌手 | 时长 |
-|---|------|------|------|
-| 1 | [唯你真](https://music.163.com/song?id=3460119639) | 灰小灰 | 3:03 |
-| 2 | [武家坡2021](https://music.163.com/song?id=1891431677) | 龍猛寺寬度 | 4:23 |
-| 3 | [我本将心向明月](https://music.163.com/song?id=1964850580) | 王朝1982 / 朱旭BooBoo | 3:41 |
-| 4 | [山神](https://music.163.com/song?id=3467117460) | Bethybai | 4:18 |
-| 5 | [秋色](https://music.163.com/song?id=3407930788) | 463XIII | 2:50 |
-| 6 | [浮游天地](https://music.163.com/song?id=1958150904) | NEHCA | 5:01 |
-| 7 | [freaks](https://music.163.com/song?id=2095514588) | zoolor | 2:59 |
-| 8 | [Love tonight](https://music.163.com/song?id=3445823378) | NCTM / SHSK / GuTs | 1:50 |
-
-## ClaudeCode_自动加入_欧美私人订制 — 5 首
+## ClaudeCode_自动加入_每日推荐 — 6 首
 
 | # | 歌名 | 歌手 | 时长 |
 |---|------|------|------|
-| 1 | [Wasted](https://music.163.com/song?id=574945270) | Juice WRLD / Lil Uzi Vert | 4:18 |
-| 2 | [Let Go](https://music.163.com/song?id=1333336513) | Beau Young Prince | 2:57 |
-| 3 | [Gotta Have You](https://music.163.com/song?id=19572271) | The Weepies | 3:19 |
-| 4 | [Holiday Crasher (Club Mix)](https://music.163.com/song?id=488952714) | Future Mind | 5:42 |
-| 5 | [Drag Me Down](https://music.163.com/song?id=1390417492) | TRA$H | 2:24 |
+| 1 | [等多久](https://music.163.com/song?id=3354334073) | Oce For张曦 | 2:37 |
+| 2 | [还好我来过](https://music.163.com/song?id=3462413825) | 供销社乐队 | 3:01 |
+| 3 | [也许我也是](https://music.163.com/song?id=3447304427) | 马雨阳 | 2:42 |
+| 4 | [呐 亲亲我](https://music.163.com/song?id=1418092852) | 幸子小姐拜托了 | 3:09 |
+| 5 | [璀璨](https://music.163.com/song?id=2026057287) | leomantic | 3:25 |
+| 6 | [寻不回](https://music.163.com/song?id=3453956182) | 于牧野 / 淘子宿舍 | 3:23 |
 
-## ClaudeCode_自动加入_私人雷达 — 1 首
-
-| # | 歌名 | 歌手 | 时长 |
-|---|------|------|------|
-| 1 | [Falling Down into Dreamland](https://music.163.com/song?id=3468204021) | 塞壬唱片-MSR / MossyStone / 留声音乐 | 2:08 |
-
-## ClaudeCode_自动加入_时光雷达 — 14 首
+## ClaudeCode_自动加入_私人雷达 — 3 首
 
 | # | 歌名 | 歌手 | 时长 |
 |---|------|------|------|
-| 1 | [To Be Yours (feat. Claud)](https://music.163.com/song?id=2030602608) | ODESZA / Claud | 3:31 |
-| 2 | [Believe It (Radio Edit)](https://music.163.com/song?id=3202590) | Spencer & Hill / Nadia Ali | 3:17 |
-| 3 | [C’Mon This](https://music.163.com/song?id=3334846) | Noferini | 3:53 |
-| 4 | [Bromance (VAVO & Steve Reece 2K15 Reboot)](https://music.163.com/song?id=399341176) | Avicii / Steve Reece / VAVO | 3:54 |
-| 5 | [Cyberworld](https://music.163.com/song?id=28853263) | X-Ray Dog | 3:21 |
-| 6 | [Who We Used To Know](https://music.163.com/song?id=1450887396) | Chris James | 3:22 |
-| 7 | [Someday (Extended Mix)](https://music.163.com/song?id=449824542) | Latroit / Lliam | 4:51 |
-| 8 | [云の遐想](https://music.163.com/song?id=1948796033) | Slim Fey | 2:35 |
-| 9 | [First of the Year (TYNAN Flip)](https://music.163.com/song?id=528272312) | TYNAN / Skrillex | 3:39 |
-| 10 | [Red House](https://music.163.com/song?id=2622331) | Frank Marino / Mahogany Rush | 12:11 |
-| 11 | [Take Me](https://music.163.com/song?id=1329122075) | William Black / Matte / RUNN | 3:12 |
-| 12 | [All I See](https://music.163.com/song?id=2063087276) | Last Heroes / Crywolf | 2:15 |
-| 13 | [Wishes](https://music.163.com/song?id=1352105685) | Grant / McCall | 4:01 |
-| 14 | [You Were Loved](https://music.163.com/song?id=1932152254) | Gryffin / OneRepublic | 3:42 |
+| 1 | [Stars Get Lonely](https://music.163.com/song?id=3459356843) | Lunak | 3:20 |
+| 2 | [Creepin' up on You](https://music.163.com/song?id=17282443) | Darren Hayes | 4:53 |
+| 3 | [Paris in the Rain](https://music.163.com/song?id=518904648) | LAUV | 3:24 |
 
-## ClaudeCode_自动加入_宝藏雷达 — 18 首
+## ClaudeCode_自动加入_时光雷达 — 1 首
 
 | # | 歌名 | 歌手 | 时长 |
 |---|------|------|------|
-| 1 | [爱里](https://music.163.com/song?id=3473793614) | 单依纯 | 3:23 |
-| 2 | [忘本 Lost Myself](https://music.163.com/song?id=3468789432) | PSY.P | 3:00 |
-| 3 | [自有频率](https://music.163.com/song?id=3472210050) | 言和 | 3:21 |
-| 4 | [Iced Tea (feat. Kkoori)](https://music.163.com/song?id=3464819122) | Kirara Magic | 3:38 |
-| 5 | [P.S. I Love You (From How I Met Your Mother)](https://music.163.com/song?id=440411695) | Robin Sparkles | 2:34 |
-| 6 | [Romans](https://music.163.com/song?id=25899671) | Adam Walicki | 1:57 |
-| 7 | [Finale](https://music.163.com/song?id=464508714) | 'Come From Away' Company / Joel Hatch | 3:29 |
-| 8 | [Runnin](https://music.163.com/song?id=519913383) | Rose Gold / James Fauntleroy | 3:19 |
-| 9 | [Details](https://music.163.com/song?id=18319540) | Robert Downey Jr. | 3:59 |
-| 10 | [MIDNIGHT LOVER](https://music.163.com/song?id=26386388) | Dusty | 4:18 |
-| 11 | [Forever](https://music.163.com/song?id=3322221480) | Pig Stinki | 3:17 |
-| 12 | [Every Day](https://music.163.com/song?id=1403136097) | Gamma Skies / Milva | 3:11 |
-| 13 | [Forget crying](https://music.163.com/song?id=510394921) | Evanti3s | 2:54 |
-| 14 | [Leave a Message](https://music.163.com/song?id=2159536800) | a!ka | 4:23 |
-| 15 | [Revenge With A Vengeance](https://music.163.com/song?id=29222491) | Jamie Christopherson | 1:46 |
-| 16 | [He Gets Me So High](https://music.163.com/song?id=1834480414) | beabadoobee | 2:45 |
-| 17 | [Four Little Diamonds](https://music.163.com/song?id=5052227) | Electric Light Orchestra | 4:05 |
-| 18 | [CHINA-7](https://music.163.com/song?id=556801624) | Sand | 3:41 |
+| 1 | [Brainiac Maniac](https://music.163.com/song?id=3019702) | Laura Shigihara | 1:42 |
 
-> 今日共新增 46 首
+## ClaudeCode_自动加入_宝藏雷达 — 13 首
+
+| # | 歌名 | 歌手 | 时长 |
+|---|------|------|------|
+| 1 | [Reborn](https://music.163.com/song?id=3467893459) | Bank Artit / Copter Nuntapong / Guy Wasu | 3:33 |
+| 2 | [we were in the bar](https://music.163.com/song?id=3469515272) | overtonight | 2:18 |
+| 3 | [Speedboat Sunset [From GTAVI: Original Score]](https://music.163.com/song?id=3467940573) | Justice / Grand Theft Auto VI | 3:50 |
+| 4 | [有趣](https://music.163.com/song?id=3473793609) | 单依纯 | 3:22 |
+| 5 | [是谁发明了我爱你](https://music.163.com/song?id=3470683055) | 斑比Bambii | 2:50 |
+| 6 | [Small Man with a Plan (From "Avengers: Doomsday"/Score)](https://music.163.com/song?id=3471895295) | Alan Silvestri | 2:46 |
+| 7 | [Brick](https://music.163.com/song?id=26774584) | Ben Folds Five | 4:32 |
+| 8 | [Nicole](https://music.163.com/song?id=28755575) | Hotel Books | 3:30 |
+| 9 | [Believe It (Radio Edit)](https://music.163.com/song?id=3202590) | Spencer & Hill / Nadia Ali | 3:17 |
+| 10 | [Ganado Ⅰ](https://music.163.com/song?id=451521165) | 内山修作 / 千本木操 | 2:06 |
+| 11 | [C-U-There](https://music.163.com/song?id=1833372036) | 宋幽 | 3:31 |
+| 12 | [lost](https://music.163.com/song?id=523042039) | karson | 1:39 |
+| 13 | [アストレイア](https://music.163.com/song?id=1481960750) | LUCA / Haruka Nakamura | 7:46 |
+
+> 今日共新增 23 首
 
 ---
-自动生成于 2026-12-27 21:51 · netease-daily-sync
+自动生成于 2026-12-28 10:16 · netease-daily-sync
