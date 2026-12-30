@@ -1,15 +1,16 @@
 # 每日归档 2026-12-30
 
-## ClaudeCode_自动加入_每日推荐 — 6 首
+## ClaudeCode_自动加入_每日推荐 — 7 首
 
 | # | 歌名 | 歌手 | 时长 |
 |---|------|------|------|
-| 1 | [烟火赴新年](https://music.163.com/song?id=1911281371) | 咻咻满 / Bo Peep / ilem | 2:29 |
-| 2 | [talk 2 much.](https://music.163.com/song?id=1472097015) | Ga3olinz | 2:49 |
-| 3 | [Leave Me Cold](https://music.163.com/song?id=3452433849) | Harmonic Thaw / Yilu7i | 2:43 |
-| 4 | [不治之症](https://music.163.com/song?id=2646581220) | 命运结构 | 2:06 |
-| 5 | [Seat for You (Feat.Ava)](https://music.163.com/song?id=3461005459) | Sean Ven | 2:46 |
-| 6 | [不足为爱](https://music.163.com/song?id=2648879567) | Veena / 怼怼 / 艾纳德 | 3:40 |
+| 1 | [渡铃](https://music.163.com/song?id=3462453916) | 鬼面P / 洛天依Official | 1:49 |
+| 2 | [烟火赴新年](https://music.163.com/song?id=1911281371) | 咻咻满 / Bo Peep / ilem | 2:29 |
+| 3 | [talk 2 much.](https://music.163.com/song?id=1472097015) | Ga3olinz | 2:49 |
+| 4 | [Leave Me Cold](https://music.163.com/song?id=3452433849) | Harmonic Thaw / Yilu7i | 2:43 |
+| 5 | [不治之症](https://music.163.com/song?id=2646581220) | 命运结构 | 2:06 |
+| 6 | [Seat for You (Feat.Ava)](https://music.163.com/song?id=3461005459) | Sean Ven | 2:46 |
+| 7 | [不足为爱](https://music.163.com/song?id=2648879567) | Veena / 怼怼 / 艾纳德 | 3:40 |
 
 ## ClaudeCode_自动加入_私人雷达 — 5 首
 
@@ -60,7 +61,7 @@
 | 15 | [Line Of Sight (feat. WYNNE & Mansionair)](https://music.163.com/song?id=1329665668) | ODESZA / Wynne / Mansionair | 3:56 |
 | 16 | [Fading Echo](https://music.163.com/song?id=2757745665) | tianyang | 1:41 |
 
-> 今日共新增 40 首
+> 今日共新增 41 首
 
 ---
-自动生成于 2026-12-30 10:53 · netease-daily-sync
+自动生成于 2026-12-30 22:39 · netease-daily-sync
