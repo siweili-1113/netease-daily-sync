@@ -1,67 +1,77 @@
-# 每日归档 2026-12-30
+# 每日归档 2026-12-31
 
 ## ClaudeCode_自动加入_每日推荐 — 7 首
 
 | # | 歌名 | 歌手 | 时长 |
 |---|------|------|------|
-| 1 | [渡铃](https://music.163.com/song?id=3462453916) | 鬼面P / 洛天依Official | 1:49 |
-| 2 | [烟火赴新年](https://music.163.com/song?id=1911281371) | 咻咻满 / Bo Peep / ilem | 2:29 |
-| 3 | [talk 2 much.](https://music.163.com/song?id=1472097015) | Ga3olinz | 2:49 |
-| 4 | [Leave Me Cold](https://music.163.com/song?id=3452433849) | Harmonic Thaw / Yilu7i | 2:43 |
-| 5 | [不治之症](https://music.163.com/song?id=2646581220) | 命运结构 | 2:06 |
-| 6 | [Seat for You (Feat.Ava)](https://music.163.com/song?id=3461005459) | Sean Ven | 2:46 |
-| 7 | [不足为爱](https://music.163.com/song?id=2648879567) | Veena / 怼怼 / 艾纳德 | 3:40 |
+| 1 | [夏日尽头的我们](https://music.163.com/song?id=3398227393) | 命运结构 / 诗岸 | 2:12 |
+| 2 | [Just Dance (yume)](https://music.163.com/song?id=3471723007) | Nine Vicious | 2:55 |
+| 3 | [Hope.(Because I know who I am)](https://music.163.com/song?id=1363781683) | BEATSOUND | 5:06 |
+| 4 | [归贰](https://music.163.com/song?id=2097045452) | 魔鬼花园（李安健） | 1:45 |
+| 5 | [Breath](https://music.163.com/song?id=2141079605) | Alex Lorry | 3:44 |
+| 6 | [Velvet](https://music.163.com/song?id=3446039103) | BLACK EGG / Wehti / YaKio | 3:17 |
+| 7 | [闺蜜一起万象棋](https://music.163.com/song?id=3679846402) | 李滇滇 | 2:48 |
 
-## ClaudeCode_自动加入_私人雷达 — 5 首
-
-| # | 歌名 | 歌手 | 时长 |
-|---|------|------|------|
-| 1 | [Whispers](https://music.163.com/song?id=3458102718) | Erika de Casier | 3:44 |
-| 2 | [Cornfield Chase in Golden hour](https://music.163.com/song?id=2004933459) | Yiiiko | 3:17 |
-| 3 | [归春颂](https://music.163.com/song?id=3317183055) | 路明熹 | 1:35 |
-| 4 | [碎 憶 拼 接 (Fractured Recall)](https://music.163.com/song?id=3356977982) | 凌晨一点的莱茵猫 / 洛米Gemini | 1:36 |
-| 5 | [The Housebuilding Song](https://music.163.com/song?id=1814819377) | David Ferguson | 3:11 |
-
-## ClaudeCode_自动加入_时光雷达 — 13 首
+## ClaudeCode_自动加入_私人雷达 — 6 首
 
 | # | 歌名 | 歌手 | 时长 |
 |---|------|------|------|
-| 1 | [Coffee (Give Me Something)](https://music.163.com/song?id=1470154071) | Tiësto / Vintage Culture | 3:09 |
-| 2 | [The Weekend](https://music.163.com/song?id=1901319159) | Bassjackers | 2:48 |
-| 3 | [My Pony](https://music.163.com/song?id=1936268951) | R3HAB | 2:33 |
-| 4 | [God-ish (German Ver.)](https://music.163.com/song?id=2133855712) | Jinja | 3:22 |
-| 5 | [Say](https://music.163.com/song?id=1377261949) | Asher Postman / Disero / Annelisa Franklin | 2:42 |
-| 6 | [Cold as Stone](https://music.163.com/song?id=544247597) | Kaskade / Charlotte Lawrence | 4:00 |
-| 7 | [My Love](https://music.163.com/song?id=529823683) | Arc North / Jonört | 3:37 |
-| 8 | [Problems](https://music.163.com/song?id=28366196) | Gifted Gab | 1:56 |
-| 9 | [Other Side](https://music.163.com/song?id=1885068922) | OVSKY / MYLK | 2:30 |
-| 10 | [Shut Me Down](https://music.163.com/song?id=523250520) | Haute | 3:29 |
-| 11 | [Do You Believe?](https://music.163.com/song?id=26954885) | Poolside | 4:33 |
-| 12 | [Nothing's New](https://music.163.com/song?id=1965557242) | Rio Romeo | 3:31 |
-| 13 | [Never Let You Go](https://music.163.com/song?id=1870388840) | Kalax | 4:57 |
+| 1 | [Kamasutra（纯音乐）](https://music.163.com/song?id=1823785042) | ViccyC | 4:18 |
+| 2 | [green plum(青梅）](https://music.163.com/song?id=3417421946) | Bethybai | 3:01 |
+| 3 | [你我共振过的夏天](https://music.163.com/song?id=3381365571) | 鹭起Herons | 2:33 |
+| 4 | [KILLING GOD WITH COMPUTERS](https://music.163.com/song?id=3462473453) | Grimes | 3:17 |
+| 5 | [林涧回响](https://music.163.com/song?id=3343778027) | CMJ | 2:29 |
+| 6 | [我本将心向明月](https://music.163.com/song?id=1964850580) | 王朝1982 / 朱旭BooBoo | 3:41 |
 
-## ClaudeCode_自动加入_宝藏雷达 — 16 首
+## ClaudeCode_自动加入_时光雷达 — 14 首
 
 | # | 歌名 | 歌手 | 时长 |
 |---|------|------|------|
-| 1 | [照片](https://music.163.com/song?id=3473794452) | 单依纯 | 4:33 |
-| 2 | [Marmota](https://music.163.com/song?id=1354827106) | FrogMonster 蛙蛙 | 3:46 |
-| 3 | [Another Day](https://music.163.com/song?id=420513509) | Adrift | 4:29 |
-| 4 | [You Say](https://music.163.com/song?id=862881809) | Sarah Close | 3:15 |
-| 5 | [Insignificantia (All Sloppy/No Joe)](https://music.163.com/song?id=19072547) | Halo / Stephen Rippy | 3:19 |
-| 6 | [爱的人才会懂](https://music.163.com/song?id=512171055) | Zoey.J | 3:41 |
-| 7 | [敬故人](https://music.163.com/song?id=1897845529) | HITA | 4:35 |
-| 8 | [朝露吟](https://music.163.com/song?id=1397684069) | 小旭音乐 / 玉璇玑 / 诗二酒 | 3:44 |
-| 9 | [I Long](https://music.163.com/song?id=3420711) | Saturnus | 10:53 |
-| 10 | [Your Tomb](https://music.163.com/song?id=17121114) | Craft Spells | 2:32 |
-| 11 | [海畔](https://music.163.com/song?id=1912405590) | Hea2t | 2:24 |
-| 12 | [cant wait you](https://music.163.com/song?id=3462482552) | Herme4 / Zy | 2:37 |
-| 13 | [光](https://music.163.com/song?id=2642058812) | Hello Nico | 3:26 |
-| 14 | [Stay on the Outside](https://music.163.com/song?id=25219616) | Whitey | 5:04 |
-| 15 | [Line Of Sight (feat. WYNNE & Mansionair)](https://music.163.com/song?id=1329665668) | ODESZA / Wynne / Mansionair | 3:56 |
-| 16 | [Fading Echo](https://music.163.com/song?id=2757745665) | tianyang | 1:41 |
+| 1 | [天公不作美](https://music.163.com/song?id=1888622459) | Stake | 2:35 |
+| 2 | [所以你睡了没](https://music.163.com/song?id=1449416890) | 沙一汀EL | 2:34 |
+| 3 | [给你给我](https://music.163.com/song?id=569200210) | 毛不易 | 4:01 |
+| 4 | [Star (反方向的钟)](https://music.163.com/song?id=1899705498) | XMASwu(吴骜) | 3:00 |
+| 5 | [回答](https://music.163.com/song?id=1994863874) | 建坤YOUNG | 2:29 |
+| 6 | [花,太阳,彩虹,你](https://music.163.com/song?id=1826189041) | Mai / 法老 / 王锐淇Ricky | 3:43 |
+| 7 | [Island Song (Closing Theme)](https://music.163.com/song?id=27776319) | Death Punchies | 1:39 |
+| 8 | [That's My Kind of Night](https://music.163.com/song?id=27585861) | Luke Bryan | 3:09 |
+| 9 | [Before The Season Ends (Instrumental Mix)](https://music.163.com/song?id=405599107) | MitiS | 6:45 |
+| 10 | [It's OK](https://music.163.com/song?id=29498558) | Tom Rosenthal | 3:11 |
+| 11 | [上裏与手抄卷](https://music.163.com/song?id=434902171) | 闫东炜 | 4:16 |
+| 12 | [啊呸](https://music.163.com/song?id=1845256284) | 孟拉宏 | 3:16 |
+| 13 | [十字军的试炼](https://music.163.com/song?id=34033672) | Various Artists | 3:05 |
+| 14 | [The Stars](https://music.163.com/song?id=482988106) | Lady A | 3:23 |
 
-> 今日共新增 41 首
+## ClaudeCode_自动加入_宝藏雷达 — 24 首
+
+| # | 歌名 | 歌手 | 时长 |
+|---|------|------|------|
+| 1 | [我管不住我自己](https://music.163.com/song?id=3473794446) | 单依纯 | 4:21 |
+| 2 | [依赖症](https://music.163.com/song?id=3468241758) | sak1⌄1 | 2:25 |
+| 3 | [Fuera Del Planeta](https://music.163.com/song?id=3467491758) | VOLT | 2:03 |
+| 4 | [逃离故事书](https://music.163.com/song?id=3676712569) | 在虚无中永存 | 2:05 |
+| 5 | [Ilvaite](https://music.163.com/song?id=3473252518) | Ludicin | 6:30 |
+| 6 | [Born A Sinner (edo rozix 1ivori)](https://music.163.com/song?id=3467822788) | Nine Vicious | 2:17 |
+| 7 | [Hopeless](https://music.163.com/song?id=3676543666) | 容祖儿 | 4:02 |
+| 8 | [Family Business](https://music.163.com/song?id=3676585868) | GORILLA GLUE / LIL NAKUR / 揽佬SKAI ISYOURGOD | 2:53 |
+| 9 | [最后一舞](https://music.163.com/song?id=3469344155) | M3mo / 月小蝶 | 1:31 |
+| 10 | [Don't Forget Where You Came From](https://music.163.com/song?id=3472093789) | Imagine Dragons / Lil Baby | 3:14 |
+| 11 | [hollowman (空心人)](https://music.163.com/song?id=3677201549) | Venoflame | 2:29 |
+| 12 | [a l w a y s y 0 u](https://music.163.com/song?id=3469007662) | STARSET | 4:54 |
+| 13 | [War Hero](https://music.163.com/song?id=3469183484) | Don Toliver | 2:37 |
+| 14 | [Indigo](https://music.163.com/song?id=525987480) | JINACTION / ACTION | 3:56 |
+| 15 | [Oleander (Phutureprimitive Symbiotic Rmx)](https://music.163.com/song?id=27224993) | Bluetech | 4:21 |
+| 16 | [You Alone](https://music.163.com/song?id=524913948) | Psychic Type | 3:44 |
+| 17 | [Contagious](https://music.163.com/song?id=1383073669) | Grant / RUNN | 3:36 |
+| 18 | [We Are The Energy](https://music.163.com/song?id=1415272507) | Metrik | 4:46 |
+| 19 | [The Unknown](https://music.163.com/song?id=1461710225) | Danny Avila | 2:38 |
+| 20 | [Dopamine](https://music.163.com/song?id=41654650) | DIIV | 3:55 |
+| 21 | [This Version Of You (feat. Julianna Barwick)](https://music.163.com/song?id=1965991637) | ODESZA / Julianna Barwick | 2:51 |
+| 22 | [Blythe](https://music.163.com/song?id=1358722282) | AIKA / TOFIE | 6:44 |
+| 23 | [yummy dummy *°:⋆ₓₒ╰(◡‿◡✿╰)](https://music.163.com/song?id=1983413394) | Yameii Online | 1:40 |
+| 24 | [~Don't lie to me~](https://music.163.com/song?id=1394828639) | Die-OverXYC | 2:01 |
+
+> 今日共新增 51 首
 
 ---
-自动生成于 2026-12-30 22:39 · netease-daily-sync
+自动生成于 2026-12-31 10:53 · netease-daily-sync
