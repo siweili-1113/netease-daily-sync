@@ -1,13 +1,15 @@
 # 每日归档 2027-01-01
 
-## ClaudeCode_自动加入_每日推荐 — 4 首
+## ClaudeCode_自动加入_每日推荐 — 6 首
 
 | # | 歌名 | 歌手 | 时长 |
 |---|------|------|------|
-| 1 | [孤星Stella](https://music.163.com/song?id=3469867979) | 水墨流苏 | 2:12 |
-| 2 | [both feet on the ground](https://music.163.com/song?id=3452050563) | Tris | 2:54 |
-| 3 | [We'll Rise](https://music.163.com/song?id=3393168280) | Lorizone | 4:22 |
-| 4 | [Never Forget](https://music.163.com/song?id=3370947096) | Akmmer | 3:45 |
+| 1 | [做个神仙](https://music.163.com/song?id=3384328281) | 锦颜子 | 3:26 |
+| 2 | [盗将行](https://music.163.com/song?id=574566207) | 花粥 / 马雨阳 | 3:18 |
+| 3 | [孤星Stella](https://music.163.com/song?id=3469867979) | 水墨流苏 | 2:12 |
+| 4 | [both feet on the ground](https://music.163.com/song?id=3452050563) | Tris | 2:54 |
+| 5 | [We'll Rise](https://music.163.com/song?id=3393168280) | Lorizone | 4:22 |
+| 6 | [Never Forget](https://music.163.com/song?id=3370947096) | Akmmer | 3:45 |
 
 ## ClaudeCode_自动加入_欧美私人订制 — 1 首
 
@@ -55,7 +57,7 @@
 | 10 | [杀风戮月](https://music.163.com/song?id=1324076745) | 伦桑 / 婪肃 | 4:02 |
 | 11 | [Same](https://music.163.com/song?id=3392207200) | Asace | 2:03 |
 
-> 今日共新增 30 首
+> 今日共新增 32 首
 
 ---
-自动生成于 2027-01-01 11:00 · netease-daily-sync
+自动生成于 2027-01-01 23:17 · netease-daily-sync
