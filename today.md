@@ -1,63 +1,81 @@
-# 每日归档 2027-01-01
+# 每日归档 2027-01-02
 
-## ClaudeCode_自动加入_每日推荐 — 6 首
-
-| # | 歌名 | 歌手 | 时长 |
-|---|------|------|------|
-| 1 | [做个神仙](https://music.163.com/song?id=3384328281) | 锦颜子 | 3:26 |
-| 2 | [盗将行](https://music.163.com/song?id=574566207) | 花粥 / 马雨阳 | 3:18 |
-| 3 | [孤星Stella](https://music.163.com/song?id=3469867979) | 水墨流苏 | 2:12 |
-| 4 | [both feet on the ground](https://music.163.com/song?id=3452050563) | Tris | 2:54 |
-| 5 | [We'll Rise](https://music.163.com/song?id=3393168280) | Lorizone | 4:22 |
-| 6 | [Never Forget](https://music.163.com/song?id=3370947096) | Akmmer | 3:45 |
-
-## ClaudeCode_自动加入_欧美私人订制 — 1 首
+## ClaudeCode_自动加入_每日推荐 — 9 首
 
 | # | 歌名 | 歌手 | 时长 |
 |---|------|------|------|
-| 1 | [Supreme (Hnny Remix)](https://music.163.com/song?id=535474092) | HNNY / Postiljonen | 7:24 |
+| 1 | [★kiss me baby☆（吻我，宝）](https://music.163.com/song?id=1835009703) | Victor☆ / 椅子不够酷 | 3:10 |
+| 2 | [精卫（万物终归向海）](https://music.163.com/song?id=3332862208) | 银翼杀手 | 2:20 |
+| 3 | [光](https://music.163.com/song?id=520581397) | OYRH / Austin Carl | 3:22 |
+| 4 | [银河列车](https://music.163.com/song?id=1941468066) | 深海呼吸 | 4:55 |
+| 5 | [秋秋秋](https://music.163.com/song?id=2635027143) | 游客j6jsy | 3:16 |
+| 6 | [Haha](https://music.163.com/song?id=2058832779) | Hao123 | 2:36 |
+| 7 | [Walking It Home](https://music.163.com/song?id=3412458492) | KotoVai | 3:53 |
+| 8 | [空山•禅](https://music.163.com/song?id=2166242736) | Bethybai / 岸炘 | 2:17 |
+| 9 | [devil cry ༎ຶ^༎ຶ [+Fantom]](https://music.163.com/song?id=1939416489) | kumanoi / wewe SIn | 2:42 |
+
+## ClaudeCode_自动加入_欧美私人订制 — 2 首
+
+| # | 歌名 | 歌手 | 时长 |
+|---|------|------|------|
+| 1 | [**** The World](https://music.163.com/song?id=1466774084) | Richard Cheese / Richard Cheese & Lounge Against The Machine | 2:22 |
+| 2 | [Down in the Valley](https://music.163.com/song?id=4384735) | The Head and the Heart | 5:03 |
 
 ## ClaudeCode_自动加入_私人雷达 — 3 首
 
 | # | 歌名 | 歌手 | 时长 |
 |---|------|------|------|
-| 1 | [**** The World](https://music.163.com/song?id=1466774084) | Richard Cheese / Richard Cheese & Lounge Against The Machine | 2:22 |
-| 2 | [慵懒](https://music.163.com/song?id=2622463205) | Dudley G | 3:18 |
-| 3 | [Springtime Strangers](https://music.163.com/song?id=3408667164) | YaKio / Wehti / BLACK EGG | 3:16 |
+| 1 | [her (feat. ZVC)](https://music.163.com/song?id=3321695297) | JVKE / ZVC | 2:24 |
+| 2 | [MONTAGEM ALWAYS](https://music.163.com/song?id=3436830669) | Trispect | 1:38 |
+| 3 | [Temple](https://music.163.com/song?id=1456677611) | Zerky / Liu | 4:55 |
 
-## ClaudeCode_自动加入_时光雷达 — 11 首
-
-| # | 歌名 | 歌手 | 时长 |
-|---|------|------|------|
-| 1 | [Queen of the Ocean](https://music.163.com/song?id=37211433) | Peter Roe | 4:47 |
-| 2 | [Can't Stop](https://music.163.com/song?id=465677733) | LOCH | 3:31 |
-| 3 | [Wake Up](https://music.163.com/song?id=1849807289) | Kowloon | 3:59 |
-| 4 | [Information Overload](https://music.163.com/song?id=1333230766) | Grabbitz / Pierce Fulton | 3:41 |
-| 5 | [Mamayev Kurgan](https://music.163.com/song?id=29017165) | Baltic Symphony Orchestra | 2:02 |
-| 6 | [We Are The Energy](https://music.163.com/song?id=1415272507) | Metrik | 4:46 |
-| 7 | [The Guardian of Angels](https://music.163.com/song?id=520458325) | NIVIRO | 3:35 |
-| 8 | [Stay With Me](https://music.163.com/song?id=2692557270) | Dabin / VELVETEARS | 3:09 |
-| 9 | [Light](https://music.163.com/song?id=2689073244) | Wehti | 3:13 |
-| 10 | [夏Ⅱ](https://music.163.com/song?id=863551420) | 爱喝柠檬茶的喵 | 3:03 |
-| 11 | [再见杰克](https://music.163.com/song?id=381821) | 痛仰乐队 | 4:33 |
-
-## ClaudeCode_自动加入_宝藏雷达 — 11 首
+## ClaudeCode_自动加入_时光雷达 — 15 首
 
 | # | 歌名 | 歌手 | 时长 |
 |---|------|------|------|
-| 1 | [bloody day](https://music.163.com/song?id=3678657364) | Orrin Archive / OsamaSon / Orrin | 1:33 |
-| 2 | [uni](https://music.163.com/song?id=3677367148) | Doja Cat | 2:42 |
-| 3 | [Los! Los! Los! (Saga of Tanya the Evil)](https://music.163.com/song?id=1408587207) | Selphius | 3:37 |
-| 4 | [Moonlight](https://music.163.com/song?id=1992694) | Steven Sharp Nelson | 3:28 |
-| 5 | [Embers](https://music.163.com/song?id=1909126248) | enluv / Molly McPhaul | 2:31 |
-| 6 | [长安城记](https://music.163.com/song?id=32944546) | 小凌 | 4:19 |
-| 7 | [Twirl](https://music.163.com/song?id=28624262) | Craft Spells | 4:18 |
-| 8 | [橼尽·当归](https://music.163.com/song?id=429460350) | 卡修Rui | 5:09 |
-| 9 | [Drama Queen](https://music.163.com/song?id=1344165160) | milk. | 4:00 |
-| 10 | [杀风戮月](https://music.163.com/song?id=1324076745) | 伦桑 / 婪肃 | 4:02 |
-| 11 | [Same](https://music.163.com/song?id=3392207200) | Asace | 2:03 |
+| 1 | [Closer To Love (Album Version)](https://music.163.com/song?id=21156324) | Mat Kearney | 3:37 |
+| 2 | [Country Road](https://music.163.com/song?id=558873173) | James Taylor | 3:25 |
+| 3 | [Hunger](https://music.163.com/song?id=1837029021) | Wolf Colony | 3:14 |
+| 4 | [Psychedelic Dance 消失在迷幻的舞池中](https://music.163.com/song?id=2078019172) | 小竹月力 | 4:02 |
+| 5 | [Spoil You](https://music.163.com/song?id=2068627) | Uness | 4:53 |
+| 6 | [Where We Started](https://music.163.com/song?id=1933812930) | Thomas Rhett / Katy Perry | 3:02 |
+| 7 | [Moonlight](https://music.163.com/song?id=1869084700) | XXXTENTACION | 2:15 |
+| 8 | [Over Overthinking You](https://music.163.com/song?id=27552320) | Christina Grimmie | 3:03 |
+| 9 | [Long Time](https://music.163.com/song?id=27412739) | Cake | 3:56 |
+| 10 | [Medallion](https://music.163.com/song?id=29088281) | F-777 | 4:24 |
+| 11 | [Details](https://music.163.com/song?id=18319540) | Robert Downey Jr. | 3:59 |
+| 12 | [Epicentre](https://music.163.com/song?id=32364154) | Liquid Cinema | 3:12 |
+| 13 | [Left Hand Free (Extended Version)](https://music.163.com/song?id=29378185) | Alt-J | 2:53 |
+| 14 | [One More Breath](https://music.163.com/song?id=1391179192) | Crimeanization | 4:03 |
+| 15 | [He Gets Me So High](https://music.163.com/song?id=1834480414) | beabadoobee | 2:45 |
 
-> 今日共新增 32 首
+## ClaudeCode_自动加入_宝藏雷达 — 21 首
+
+| # | 歌名 | 歌手 | 时长 |
+|---|------|------|------|
+| 1 | [拉黑是一种解脱](https://music.163.com/song?id=3471795720) | MC派蒙 | 2:04 |
+| 2 | [missing](https://music.163.com/song?id=3440191087) | mixed matches | 2:46 |
+| 3 | [莉莉丝Lilith](https://music.163.com/song?id=3675046889) | 凶狠凯蒂 | 2:41 |
+| 4 | [TENDER](https://music.163.com/song?id=3473794450) | 单依纯 | 2:59 |
+| 5 | [Halfway to Somewhere](https://music.163.com/song?id=3474163628) | 异环10AM / Shymie / 曲扬 | 3:42 |
+| 6 | [禁果](https://music.163.com/song?id=3474516281) | ONER | 2:51 |
+| 7 | [Not Giving Up On Us](https://music.163.com/song?id=3463933416) | Martin Garrix / Aitana | 3:45 |
+| 8 | [sex](https://music.163.com/song?id=3675742814) | leroy | 4:03 |
+| 9 | [我（他们嘲笑我）](https://music.163.com/song?id=3468326903) | 四层吉士 | 2:43 |
+| 10 | [这就是成长吗？ Is This Growing Up?](https://music.163.com/song?id=3468790220) | PSY.P | 3:41 |
+| 11 | [The Middle](https://music.163.com/song?id=3471646221) | The Chainsmokers / Crankdat | 3:06 |
+| 12 | [Dogs (Early Version Rough Mix)](https://music.163.com/song?id=3467840201) | Pink Floyd | 17:48 |
+| 13 | [圣诞雪pt.4](https://music.163.com/song?id=3675092797) | 罗湘骏eiteen | 3:32 |
+| 14 | [say so beat](https://music.163.com/song?id=3465234770) | VOLT | 2:15 |
+| 15 | [Block](https://music.163.com/song?id=1466692810) | 梁晓雪 | 4:13 |
+| 16 | [Worker’s Song](https://music.163.com/song?id=4023802) | Dropkick Murphys | 3:28 |
+| 17 | [Right Where I Belong](https://music.163.com/song?id=545198083) | Kaitlyn Maher / Windy Wagner | 2:09 |
+| 18 | [Owe You (Original Mix)](https://music.163.com/song?id=34586160) | Giacca & Flores | 5:50 |
+| 19 | [10×10](https://music.163.com/song?id=4382205) | The Dead / The Fierce | 4:19 |
+| 20 | [Guns Down (Extended Mix)](https://music.163.com/song?id=507134010) | Florian Picasso | 4:15 |
+| 21 | [Drug Lab](https://music.163.com/song?id=1937086) | Joseph Trapanese / Mike Shinoda | 3:45 |
+
+> 今日共新增 50 首
 
 ---
-自动生成于 2027-01-01 23:17 · netease-daily-sync
+自动生成于 2027-01-02 10:48 · netease-daily-sync
