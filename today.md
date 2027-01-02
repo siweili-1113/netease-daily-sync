@@ -1,18 +1,19 @@
 # 每日归档 2027-01-02
 
-## ClaudeCode_自动加入_每日推荐 — 9 首
+## ClaudeCode_自动加入_每日推荐 — 10 首
 
 | # | 歌名 | 歌手 | 时长 |
 |---|------|------|------|
-| 1 | [★kiss me baby☆（吻我，宝）](https://music.163.com/song?id=1835009703) | Victor☆ / 椅子不够酷 | 3:10 |
-| 2 | [精卫（万物终归向海）](https://music.163.com/song?id=3332862208) | 银翼杀手 | 2:20 |
-| 3 | [光](https://music.163.com/song?id=520581397) | OYRH / Austin Carl | 3:22 |
-| 4 | [银河列车](https://music.163.com/song?id=1941468066) | 深海呼吸 | 4:55 |
-| 5 | [秋秋秋](https://music.163.com/song?id=2635027143) | 游客j6jsy | 3:16 |
-| 6 | [Haha](https://music.163.com/song?id=2058832779) | Hao123 | 2:36 |
-| 7 | [Walking It Home](https://music.163.com/song?id=3412458492) | KotoVai | 3:53 |
-| 8 | [空山•禅](https://music.163.com/song?id=2166242736) | Bethybai / 岸炘 | 2:17 |
-| 9 | [devil cry ༎ຶ^༎ຶ [+Fantom]](https://music.163.com/song?id=1939416489) | kumanoi / wewe SIn | 2:42 |
+| 1 | [phone kisses +](https://music.163.com/song?id=3343637146) | suhmeduh | 2:16 |
+| 2 | [★kiss me baby☆（吻我，宝）](https://music.163.com/song?id=1835009703) | Victor☆ / 椅子不够酷 | 3:10 |
+| 3 | [精卫（万物终归向海）](https://music.163.com/song?id=3332862208) | 银翼杀手 | 2:20 |
+| 4 | [光](https://music.163.com/song?id=520581397) | OYRH / Austin Carl | 3:22 |
+| 5 | [银河列车](https://music.163.com/song?id=1941468066) | 深海呼吸 | 4:55 |
+| 6 | [秋秋秋](https://music.163.com/song?id=2635027143) | 游客j6jsy | 3:16 |
+| 7 | [Haha](https://music.163.com/song?id=2058832779) | Hao123 | 2:36 |
+| 8 | [Walking It Home](https://music.163.com/song?id=3412458492) | KotoVai | 3:53 |
+| 9 | [空山•禅](https://music.163.com/song?id=2166242736) | Bethybai / 岸炘 | 2:17 |
+| 10 | [devil cry ༎ຶ^༎ຶ [+Fantom]](https://music.163.com/song?id=1939416489) | kumanoi / wewe SIn | 2:42 |
 
 ## ClaudeCode_自动加入_欧美私人订制 — 2 首
 
@@ -75,7 +76,7 @@
 | 20 | [Guns Down (Extended Mix)](https://music.163.com/song?id=507134010) | Florian Picasso | 4:15 |
 | 21 | [Drug Lab](https://music.163.com/song?id=1937086) | Joseph Trapanese / Mike Shinoda | 3:45 |
 
-> 今日共新增 50 首
+> 今日共新增 51 首
 
 ---
-自动生成于 2027-01-02 10:48 · netease-daily-sync
+自动生成于 2027-01-02 21:59 · netease-daily-sync
